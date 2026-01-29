@@ -1,0 +1,5478 @@
+{
+    "ResultCode": 1,
+    "ErrorCodes": [],
+    "Items": [
+        {
+            "CountryIso": "AD",
+            "CountryName": "Andorra",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "376",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "AD"
+            ]
+        },
+        {
+            "CountryIso": "AE",
+            "CountryName": "United Arab Emirates",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "971",
+                    "MinimumLength": 8,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "AE"
+            ]
+        },
+        {
+            "CountryIso": "AF",
+            "CountryName": "Afghanistan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "93",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "AF"
+            ]
+        },
+        {
+            "CountryIso": "AG",
+            "CountryName": "Antigua",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1268",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "AG"
+            ]
+        },
+        {
+            "CountryIso": "AI",
+            "CountryName": "Anguilla",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1264",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "AI"
+            ]
+        },
+        {
+            "CountryIso": "AL",
+            "CountryName": "Albania",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "355",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "AL"
+            ]
+        },
+        {
+            "CountryIso": "AM",
+            "CountryName": "Armenia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "374",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "AM"
+            ]
+        },
+        {
+            "CountryIso": "AN",
+            "CountryName": "Netherlands Antilles",
+            "InternationalDialingInformation": [],
+            "RegionCodes": [
+                "AN"
+            ]
+        },
+        {
+            "CountryIso": "AO",
+            "CountryName": "Angola",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "244",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "AO"
+            ]
+        },
+        {
+            "CountryIso": "AR",
+            "CountryName": "Argentina",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "54",
+                    "MinimumLength": 12,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "AR"
+            ]
+        },
+        {
+            "CountryIso": "AS",
+            "CountryName": "American Samoa",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1684",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "AS"
+            ]
+        },
+        {
+            "CountryIso": "AT",
+            "CountryName": "Austria",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "43",
+                    "MinimumLength": 6,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "AT"
+            ]
+        },
+        {
+            "CountryIso": "AU",
+            "CountryName": "Australia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "61",
+                    "MinimumLength": 7,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "AU"
+            ]
+        },
+        {
+            "CountryIso": "AW",
+            "CountryName": "Aruba",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "297",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "AW"
+            ]
+        },
+        {
+            "CountryIso": "AZ",
+            "CountryName": "Azerbaijan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "994",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "AZ"
+            ]
+        },
+        {
+            "CountryIso": "BA",
+            "CountryName": "Bosnia & Herzegovina",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "387",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "BA"
+            ]
+        },
+        {
+            "CountryIso": "BB",
+            "CountryName": "Barbados",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1246",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BB"
+            ]
+        },
+        {
+            "CountryIso": "BD",
+            "CountryName": "Bangladesh",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "880",
+                    "MinimumLength": 9,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "BD"
+            ]
+        },
+        {
+            "CountryIso": "BE",
+            "CountryName": "Belgium",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "32",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BE"
+            ]
+        },
+        {
+            "CountryIso": "BF",
+            "CountryName": "Burkina Faso",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "226",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BF"
+            ]
+        },
+        {
+            "CountryIso": "BG",
+            "CountryName": "Bulgaria",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "359",
+                    "MinimumLength": 9,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "BG"
+            ]
+        },
+        {
+            "CountryIso": "BH",
+            "CountryName": "Bahrain",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "973",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BH"
+            ]
+        },
+        {
+            "CountryIso": "BI",
+            "CountryName": "Burundi",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "257",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BI"
+            ]
+        },
+        {
+            "CountryIso": "BJ",
+            "CountryName": "Benin",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "229",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "BJ"
+            ]
+        },
+        {
+            "CountryIso": "BM",
+            "CountryName": "Bermuda",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1441",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BM"
+            ]
+        },
+        {
+            "CountryIso": "BN",
+            "CountryName": "Brunei Darussalam",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "673",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "BN"
+            ]
+        },
+        {
+            "CountryIso": "BO",
+            "CountryName": "Bolivia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "591",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "BO"
+            ]
+        },
+        {
+            "CountryIso": "BQ",
+            "CountryName": "Bonaire",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "599",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "BQ"
+            ]
+        },
+        {
+            "CountryIso": "BR",
+            "CountryName": "Brazil",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "55",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "BR"
+            ]
+        },
+        {
+            "CountryIso": "BS",
+            "CountryName": "The Bahamas",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1242",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BS"
+            ]
+        },
+        {
+            "CountryIso": "BT",
+            "CountryName": "Bhutan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "975",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "BT"
+            ]
+        },
+        {
+            "CountryIso": "BW",
+            "CountryName": "Botswana",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "267",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "BW"
+            ]
+        },
+        {
+            "CountryIso": "BY",
+            "CountryName": "Belarus",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "375",
+                    "MinimumLength": 9,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "BY"
+            ]
+        },
+        {
+            "CountryIso": "BZ",
+            "CountryName": "Belize",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "501",
+                    "MinimumLength": 10,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "BZ"
+            ]
+        },
+        {
+            "CountryIso": "CA",
+            "CountryName": "Canada",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1204",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1226",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1236",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1249",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1250",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1257",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1263",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1289",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1306",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1343",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1354",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1365",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1367",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1368",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1382",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1403",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1416",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1418",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1428",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1431",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1437",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1438",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1450",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1468",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1474",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1506",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1514",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1519",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1548",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1579",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1581",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1584",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1587",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1600",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1604",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1613",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1622",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1633",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1639",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1647",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1672",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1683",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1705",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1709",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1742",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1753",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1778",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1780",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1782",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1807",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1819",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1825",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1867",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1873",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1879",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1902",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1905",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1942",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "CA"
+            ]
+        },
+        {
+            "CountryIso": "CD",
+            "CountryName": "Democratic Republic of  the Congo",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "243",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "CD"
+            ]
+        },
+        {
+            "CountryIso": "CF",
+            "CountryName": "Central African Republic",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "236",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "CF"
+            ]
+        },
+        {
+            "CountryIso": "CG",
+            "CountryName": "Republic of the Congo",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "242",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "CG"
+            ]
+        },
+        {
+            "CountryIso": "CH",
+            "CountryName": "Switzerland",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "41",
+                    "MinimumLength": 11,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "CH"
+            ]
+        },
+        {
+            "CountryIso": "CI",
+            "CountryName": "Ivory Coast",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "225",
+                    "MinimumLength": 13,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "CI"
+            ]
+        },
+        {
+            "CountryIso": "CK",
+            "CountryName": "Cook Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "682",
+                    "MinimumLength": 8,
+                    "MaximumLength": 8
+                }
+            ],
+            "RegionCodes": [
+                "CK"
+            ]
+        },
+        {
+            "CountryIso": "CL",
+            "CountryName": "Chile",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "56",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "CL"
+            ]
+        },
+        {
+            "CountryIso": "CM",
+            "CountryName": "Cameroon",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "237",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "CM"
+            ]
+        },
+        {
+            "CountryIso": "CN",
+            "CountryName": "China",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "86",
+                    "MinimumLength": 9,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "CN"
+            ]
+        },
+        {
+            "CountryIso": "CO",
+            "CountryName": "Colombia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "57",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "CO"
+            ]
+        },
+        {
+            "CountryIso": "CR",
+            "CountryName": "Costa Rica",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "506",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "CR"
+            ]
+        },
+        {
+            "CountryIso": "CU",
+            "CountryName": "Cuba",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "53",
+                    "MinimumLength": 8,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "CU"
+            ]
+        },
+        {
+            "CountryIso": "CV",
+            "CountryName": "Cape Verde",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "238",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "CV"
+            ]
+        },
+        {
+            "CountryIso": "CW",
+            "CountryName": "Curacao",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "599",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "CW"
+            ]
+        },
+        {
+            "CountryIso": "CY",
+            "CountryName": "Cyprus",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "357",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "CY"
+            ]
+        },
+        {
+            "CountryIso": "CZ",
+            "CountryName": "Czech Republic",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "420",
+                    "MinimumLength": 12,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "CZ"
+            ]
+        },
+        {
+            "CountryIso": "DE",
+            "CountryName": "Germany",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "49",
+                    "MinimumLength": 6,
+                    "MaximumLength": 17
+                }
+            ],
+            "RegionCodes": [
+                "DE"
+            ]
+        },
+        {
+            "CountryIso": "DJ",
+            "CountryName": "Djibouti",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "253",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "DJ"
+            ]
+        },
+        {
+            "CountryIso": "DK",
+            "CountryName": "Denmark",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "45",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "DK"
+            ]
+        },
+        {
+            "CountryIso": "DM",
+            "CountryName": "Dominica",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1767",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "DM"
+            ]
+        },
+        {
+            "CountryIso": "DO",
+            "CountryName": "Dominican Republic",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1800",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1809",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1829",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1849",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "DO"
+            ]
+        },
+        {
+            "CountryIso": "DZ",
+            "CountryName": "Algeria",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "213",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "DZ"
+            ]
+        },
+        {
+            "CountryIso": "EC",
+            "CountryName": "Ecuador",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "593",
+                    "MinimumLength": 11,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "EC"
+            ]
+        },
+        {
+            "CountryIso": "EE",
+            "CountryName": "Estonia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "372",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "EE"
+            ]
+        },
+        {
+            "CountryIso": "EG",
+            "CountryName": "Egypt",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "20",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "EG"
+            ]
+        },
+        {
+            "CountryIso": "ER",
+            "CountryName": "Eritrea",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "291",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "ER"
+            ]
+        },
+        {
+            "CountryIso": "ES",
+            "CountryName": "Spain",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "34",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "ES"
+            ]
+        },
+        {
+            "CountryIso": "ET",
+            "CountryName": "Ethiopia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "251",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "ET"
+            ]
+        },
+        {
+            "CountryIso": "FI",
+            "CountryName": "Finland",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "358",
+                    "MinimumLength": 8,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "FI"
+            ]
+        },
+        {
+            "CountryIso": "FJ",
+            "CountryName": "Fiji",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "679",
+                    "MinimumLength": 10,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "FJ"
+            ]
+        },
+        {
+            "CountryIso": "FK",
+            "CountryName": "Falkland Islands (Malvinas)",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "500",
+                    "MinimumLength": 8,
+                    "MaximumLength": 8
+                }
+            ],
+            "RegionCodes": [
+                "FK"
+            ]
+        },
+        {
+            "CountryIso": "FM",
+            "CountryName": "Micronesia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "691",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "FM"
+            ]
+        },
+        {
+            "CountryIso": "FO",
+            "CountryName": "Faroe Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "298",
+                    "MinimumLength": 9,
+                    "MaximumLength": 9
+                }
+            ],
+            "RegionCodes": [
+                "FO"
+            ]
+        },
+        {
+            "CountryIso": "FR",
+            "CountryName": "France",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "33",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "FR"
+            ]
+        },
+        {
+            "CountryIso": "GA",
+            "CountryName": "Gabon",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "241",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "GA"
+            ]
+        },
+        {
+            "CountryIso": "GB",
+            "CountryName": "United Kingdom",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "44",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GB"
+            ]
+        },
+        {
+            "CountryIso": "GD",
+            "CountryName": "Grenada",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1473",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "GD"
+            ]
+        },
+        {
+            "CountryIso": "GE",
+            "CountryName": "Georgia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "995",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GE"
+            ]
+        },
+        {
+            "CountryIso": "GF",
+            "CountryName": "French Guiana",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "594",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GF"
+            ]
+        },
+        {
+            "CountryIso": "GH",
+            "CountryName": "Ghana",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "233",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GH"
+            ]
+        },
+        {
+            "CountryIso": "GI",
+            "CountryName": "Gibraltar",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "350",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "GI"
+            ]
+        },
+        {
+            "CountryIso": "GL",
+            "CountryName": "Greenland",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "299",
+                    "MinimumLength": 9,
+                    "MaximumLength": 9
+                }
+            ],
+            "RegionCodes": [
+                "GL"
+            ]
+        },
+        {
+            "CountryIso": "GM",
+            "CountryName": "Gambia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "220",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "GM"
+            ]
+        },
+        {
+            "CountryIso": "GN",
+            "CountryName": "Guinea",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "224",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GN"
+            ]
+        },
+        {
+            "CountryIso": "GP",
+            "CountryName": "Guadeloupe",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "590",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GP"
+            ]
+        },
+        {
+            "CountryIso": "GQ",
+            "CountryName": "Equatorial Guinea",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "240",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GQ"
+            ]
+        },
+        {
+            "CountryIso": "GR",
+            "CountryName": "Greece",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "30",
+                    "MinimumLength": 12,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "GR"
+            ]
+        },
+        {
+            "CountryIso": "GT",
+            "CountryName": "Guatemala",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "502",
+                    "MinimumLength": 11,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "GT"
+            ]
+        },
+        {
+            "CountryIso": "GU",
+            "CountryName": "Guam",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1671",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "GU"
+            ]
+        },
+        {
+            "CountryIso": "GW",
+            "CountryName": "Guinea Bissau",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "245",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "GW"
+            ]
+        },
+        {
+            "CountryIso": "GY",
+            "CountryName": "Guyana",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "592",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "GY"
+            ]
+        },
+        {
+            "CountryIso": "HK",
+            "CountryName": "Hong Kong",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "852",
+                    "MinimumLength": 8,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "HK"
+            ]
+        },
+        {
+            "CountryIso": "HN",
+            "CountryName": "Honduras",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "504",
+                    "MinimumLength": 11,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "HN"
+            ]
+        },
+        {
+            "CountryIso": "HR",
+            "CountryName": "Croatia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "385",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "HR"
+            ]
+        },
+        {
+            "CountryIso": "HT",
+            "CountryName": "Haiti",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "509",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "HT"
+            ]
+        },
+        {
+            "CountryIso": "HU",
+            "CountryName": "Hungary",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "36",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "HU"
+            ]
+        },
+        {
+            "CountryIso": "ID",
+            "CountryName": "Indonesia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "62",
+                    "MinimumLength": 9,
+                    "MaximumLength": 19
+                }
+            ],
+            "RegionCodes": [
+                "ID"
+            ]
+        },
+        {
+            "CountryIso": "IE",
+            "CountryName": "Ireland",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "353",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "IE"
+            ]
+        },
+        {
+            "CountryIso": "IL",
+            "CountryName": "Israel",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "972",
+                    "MinimumLength": 10,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "IL"
+            ]
+        },
+        {
+            "CountryIso": "IN",
+            "CountryName": "India",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "91",
+                    "MinimumLength": 10,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "IN"
+            ]
+        },
+        {
+            "CountryIso": "IO",
+            "CountryName": "British Indian Ocean Territory",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "246",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "IO"
+            ]
+        },
+        {
+            "CountryIso": "IQ",
+            "CountryName": "Iraq",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "964",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "IQ"
+            ]
+        },
+        {
+            "CountryIso": "IR",
+            "CountryName": "Iran",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "98",
+                    "MinimumLength": 6,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "IR"
+            ]
+        },
+        {
+            "CountryIso": "IS",
+            "CountryName": "Iceland",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "354",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "IS"
+            ]
+        },
+        {
+            "CountryIso": "IT",
+            "CountryName": "Italy",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "39",
+                    "MinimumLength": 8,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "IT"
+            ]
+        },
+        {
+            "CountryIso": "JM",
+            "CountryName": "Jamaica",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1658",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1876",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "JM"
+            ]
+        },
+        {
+            "CountryIso": "JO",
+            "CountryName": "Jordan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "962",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "JO"
+            ]
+        },
+        {
+            "CountryIso": "JP",
+            "CountryName": "Japan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "81",
+                    "MinimumLength": 10,
+                    "MaximumLength": 19
+                }
+            ],
+            "RegionCodes": [
+                "JP"
+            ]
+        },
+        {
+            "CountryIso": "KE",
+            "CountryName": "Kenya",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "254",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "KE"
+            ]
+        },
+        {
+            "CountryIso": "KG",
+            "CountryName": "Kyrgyzstan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "996",
+                    "MinimumLength": 12,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "KG"
+            ]
+        },
+        {
+            "CountryIso": "KH",
+            "CountryName": "Cambodia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "855",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "KH"
+            ]
+        },
+        {
+            "CountryIso": "KI",
+            "CountryName": "Kiribati",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "686",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "KI"
+            ]
+        },
+        {
+            "CountryIso": "KM",
+            "CountryName": "Comoros",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "269",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "KM"
+            ]
+        },
+        {
+            "CountryIso": "KN",
+            "CountryName": "St. Kitts",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1869",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "KN"
+            ]
+        },
+        {
+            "CountryIso": "KP",
+            "CountryName": "North Korea",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "850",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "KP"
+            ]
+        },
+        {
+            "CountryIso": "KR",
+            "CountryName": "South Korea",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "82",
+                    "MinimumLength": 7,
+                    "MaximumLength": 16
+                }
+            ],
+            "RegionCodes": [
+                "KR"
+            ]
+        },
+        {
+            "CountryIso": "KW",
+            "CountryName": "Kuwait",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "965",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "KW"
+            ]
+        },
+        {
+            "CountryIso": "KY",
+            "CountryName": "Cayman Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1345",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "KY"
+            ]
+        },
+        {
+            "CountryIso": "KZ",
+            "CountryName": "Kazakhstan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "7",
+                    "MinimumLength": 11,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "KZ"
+            ]
+        },
+        {
+            "CountryIso": "LA",
+            "CountryName": "Laos",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "856",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "LA"
+            ]
+        },
+        {
+            "CountryIso": "LB",
+            "CountryName": "Lebanon",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "961",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "LB"
+            ]
+        },
+        {
+            "CountryIso": "LC",
+            "CountryName": "St. Lucia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1758",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "LC"
+            ]
+        },
+        {
+            "CountryIso": "LI",
+            "CountryName": "Liechtenstein",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "423",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "LI"
+            ]
+        },
+        {
+            "CountryIso": "LK",
+            "CountryName": "Sri Lanka",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "94",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "LK"
+            ]
+        },
+        {
+            "CountryIso": "LR",
+            "CountryName": "Liberia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "231",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "LR"
+            ]
+        },
+        {
+            "CountryIso": "LS",
+            "CountryName": "Lesotho",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "266",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "LS"
+            ]
+        },
+        {
+            "CountryIso": "LT",
+            "CountryName": "Lithuania",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "370",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "LT"
+            ]
+        },
+        {
+            "CountryIso": "LU",
+            "CountryName": "Luxembourg",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "352",
+                    "MinimumLength": 7,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "LU"
+            ]
+        },
+        {
+            "CountryIso": "LV",
+            "CountryName": "Latvia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "371",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "LV"
+            ]
+        },
+        {
+            "CountryIso": "LY",
+            "CountryName": "Libya",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "218",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "LY"
+            ]
+        },
+        {
+            "CountryIso": "MA",
+            "CountryName": "Morocco",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "212",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MA"
+            ]
+        },
+        {
+            "CountryIso": "MC",
+            "CountryName": "Monaco",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "377",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MC"
+            ]
+        },
+        {
+            "CountryIso": "MD",
+            "CountryName": "Moldova",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "373",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "MD"
+            ]
+        },
+        {
+            "CountryIso": "ME",
+            "CountryName": "Montenegro",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "382",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "ME"
+            ]
+        },
+        {
+            "CountryIso": "MF",
+            "CountryName": "St. Martin",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "590",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MF"
+            ]
+        },
+        {
+            "CountryIso": "MG",
+            "CountryName": "Madagascar",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "261",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MG"
+            ]
+        },
+        {
+            "CountryIso": "MH",
+            "CountryName": "Marshall Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "692",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "MH"
+            ]
+        },
+        {
+            "CountryIso": "MK",
+            "CountryName": "Macedonia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "389",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "MK"
+            ]
+        },
+        {
+            "CountryIso": "ML",
+            "CountryName": "Mali",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "223",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "ML"
+            ]
+        },
+        {
+            "CountryIso": "MM",
+            "CountryName": "Myanmar",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "95",
+                    "MinimumLength": 8,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MM"
+            ]
+        },
+        {
+            "CountryIso": "MN",
+            "CountryName": "Mongolia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "976",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "MN"
+            ]
+        },
+        {
+            "CountryIso": "MO",
+            "CountryName": "Macao",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "853",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "MO"
+            ]
+        },
+        {
+            "CountryIso": "MP",
+            "CountryName": "Northern Mariana Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1670",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "MP"
+            ]
+        },
+        {
+            "CountryIso": "MQ",
+            "CountryName": "Martinique",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "596",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MQ"
+            ]
+        },
+        {
+            "CountryIso": "MR",
+            "CountryName": "Mauritania",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "222",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "MR"
+            ]
+        },
+        {
+            "CountryIso": "MS",
+            "CountryName": "Montserrat",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1664",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "MS"
+            ]
+        },
+        {
+            "CountryIso": "MT",
+            "CountryName": "Malta",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "356",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "MT"
+            ]
+        },
+        {
+            "CountryIso": "MU",
+            "CountryName": "Mauritius",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "230",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "MU"
+            ]
+        },
+        {
+            "CountryIso": "MV",
+            "CountryName": "Maldives",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "960",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "MV"
+            ]
+        },
+        {
+            "CountryIso": "MW",
+            "CountryName": "Malawi",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "265",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MW"
+            ]
+        },
+        {
+            "CountryIso": "MX",
+            "CountryName": "Mexico",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "52",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MX"
+            ]
+        },
+        {
+            "CountryIso": "MY",
+            "CountryName": "Malaysia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "60",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MY"
+            ]
+        },
+        {
+            "CountryIso": "MZ",
+            "CountryName": "Mozambique",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "258",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "MZ"
+            ]
+        },
+        {
+            "CountryIso": "NA",
+            "CountryName": "Namibia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "264",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "NA"
+            ]
+        },
+        {
+            "CountryIso": "NC",
+            "CountryName": "New Caledonia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "687",
+                    "MinimumLength": 9,
+                    "MaximumLength": 9
+                }
+            ],
+            "RegionCodes": [
+                "NC"
+            ]
+        },
+        {
+            "CountryIso": "NE",
+            "CountryName": "Niger",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "227",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "NE"
+            ]
+        },
+        {
+            "CountryIso": "NF",
+            "CountryName": "Norfolk Island",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "672",
+                    "MinimumLength": 9,
+                    "MaximumLength": 9
+                }
+            ],
+            "RegionCodes": [
+                "NF"
+            ]
+        },
+        {
+            "CountryIso": "NG",
+            "CountryName": "Nigeria",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "234",
+                    "MinimumLength": 13,
+                    "MaximumLength": 17
+                }
+            ],
+            "RegionCodes": [
+                "NG"
+            ]
+        },
+        {
+            "CountryIso": "NI",
+            "CountryName": "Nicaragua",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "505",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "NI"
+            ]
+        },
+        {
+            "CountryIso": "NL",
+            "CountryName": "Netherlands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "31",
+                    "MinimumLength": 7,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "NL"
+            ]
+        },
+        {
+            "CountryIso": "NO",
+            "CountryName": "Norway",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "47",
+                    "MinimumLength": 7,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "NO"
+            ]
+        },
+        {
+            "CountryIso": "NP",
+            "CountryName": "Nepal",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "977",
+                    "MinimumLength": 11,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "NP"
+            ]
+        },
+        {
+            "CountryIso": "NR",
+            "CountryName": "Nauru",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "674",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "NR"
+            ]
+        },
+        {
+            "CountryIso": "NU",
+            "CountryName": "Niue",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "683",
+                    "MinimumLength": 7,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "NU"
+            ]
+        },
+        {
+            "CountryIso": "NZ",
+            "CountryName": "New Zealand",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "64",
+                    "MinimumLength": 7,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "NZ"
+            ]
+        },
+        {
+            "CountryIso": "OM",
+            "CountryName": "Oman",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "968",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "OM"
+            ]
+        },
+        {
+            "CountryIso": "PA",
+            "CountryName": "Panama",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "507",
+                    "MinimumLength": 10,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "PA"
+            ]
+        },
+        {
+            "CountryIso": "PE",
+            "CountryName": "Peru",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "51",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "PE"
+            ]
+        },
+        {
+            "CountryIso": "PF",
+            "CountryName": "French Polynesia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "689",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "PF"
+            ]
+        },
+        {
+            "CountryIso": "PG",
+            "CountryName": "Papua New Guinea",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "675",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "PG"
+            ]
+        },
+        {
+            "CountryIso": "PH",
+            "CountryName": "Philippines",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "63",
+                    "MinimumLength": 8,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "PH"
+            ]
+        },
+        {
+            "CountryIso": "PK",
+            "CountryName": "Pakistan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "92",
+                    "MinimumLength": 10,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "PK"
+            ]
+        },
+        {
+            "CountryIso": "PL",
+            "CountryName": "Poland",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "48",
+                    "MinimumLength": 8,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "PL"
+            ]
+        },
+        {
+            "CountryIso": "PM",
+            "CountryName": "St. Pierre & Miquelon",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "508",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "PM"
+            ]
+        },
+        {
+            "CountryIso": "PR",
+            "CountryName": "Puerto Rico",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1787",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1939",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "PR"
+            ]
+        },
+        {
+            "CountryIso": "PS",
+            "CountryName": "Palestine",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "970",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "PS"
+            ]
+        },
+        {
+            "CountryIso": "PT",
+            "CountryName": "Portugal",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "351",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "PT"
+            ]
+        },
+        {
+            "CountryIso": "PW",
+            "CountryName": "Palau",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "680",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "PW"
+            ]
+        },
+        {
+            "CountryIso": "PY",
+            "CountryName": "Paraguay",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "595",
+                    "MinimumLength": 9,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "PY"
+            ]
+        },
+        {
+            "CountryIso": "QA",
+            "CountryName": "Qatar",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "974",
+                    "MinimumLength": 10,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "QA"
+            ]
+        },
+        {
+            "CountryIso": "RE",
+            "CountryName": "Reunion",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "262",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "RE"
+            ]
+        },
+        {
+            "CountryIso": "RO",
+            "CountryName": "Romania",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "40",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "RO"
+            ]
+        },
+        {
+            "CountryIso": "RS",
+            "CountryName": "Serbia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "381",
+                    "MinimumLength": 9,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "RS"
+            ]
+        },
+        {
+            "CountryIso": "RU",
+            "CountryName": "Russia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "7",
+                    "MinimumLength": 11,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "RU"
+            ]
+        },
+        {
+            "CountryIso": "RW",
+            "CountryName": "Rwanda",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "250",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "RW"
+            ]
+        },
+        {
+            "CountryIso": "SA",
+            "CountryName": "Saudi Arabia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "966",
+                    "MinimumLength": 12,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "SA"
+            ]
+        },
+        {
+            "CountryIso": "SB",
+            "CountryName": "Solomon Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "677",
+                    "MinimumLength": 8,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "SB"
+            ]
+        },
+        {
+            "CountryIso": "SC",
+            "CountryName": "Seychelles",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "248",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "SC"
+            ]
+        },
+        {
+            "CountryIso": "SD",
+            "CountryName": "Sudan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "249",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "SD"
+            ]
+        },
+        {
+            "CountryIso": "SE",
+            "CountryName": "Sweden",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "46",
+                    "MinimumLength": 8,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "SE"
+            ]
+        },
+        {
+            "CountryIso": "SG",
+            "CountryName": "Singapore",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "65",
+                    "MinimumLength": 10,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "SG"
+            ]
+        },
+        {
+            "CountryIso": "SH",
+            "CountryName": "St. Helena",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "290",
+                    "MinimumLength": 7,
+                    "MaximumLength": 8
+                }
+            ],
+            "RegionCodes": [
+                "SH"
+            ]
+        },
+        {
+            "CountryIso": "SI",
+            "CountryName": "Slovenia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "386",
+                    "MinimumLength": 8,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "SI"
+            ]
+        },
+        {
+            "CountryIso": "SK",
+            "CountryName": "Slovakia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "421",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "SK"
+            ]
+        },
+        {
+            "CountryIso": "SL",
+            "CountryName": "Sierra Leone",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "232",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "SL"
+            ]
+        },
+        {
+            "CountryIso": "SM",
+            "CountryName": "San Marino",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "378",
+                    "MinimumLength": 11,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "SM"
+            ]
+        },
+        {
+            "CountryIso": "SN",
+            "CountryName": "Senegal",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "221",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "SN"
+            ]
+        },
+        {
+            "CountryIso": "SO",
+            "CountryName": "Somaliland",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "252",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "SO"
+            ]
+        },
+        {
+            "CountryIso": "SR",
+            "CountryName": "Suriname",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "597",
+                    "MinimumLength": 9,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "SR"
+            ]
+        },
+        {
+            "CountryIso": "SS",
+            "CountryName": "South Sudan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "211",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "SS"
+            ]
+        },
+        {
+            "CountryIso": "ST",
+            "CountryName": "Sao Tome & Principe",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "239",
+                    "MinimumLength": 10,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "ST"
+            ]
+        },
+        {
+            "CountryIso": "SV",
+            "CountryName": "El Salvador",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "503",
+                    "MinimumLength": 10,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "SV"
+            ]
+        },
+        {
+            "CountryIso": "SX",
+            "CountryName": "Sint Maarten (Dutch part)",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1721",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "SX"
+            ]
+        },
+        {
+            "CountryIso": "SY",
+            "CountryName": "Syria",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "963",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "SY"
+            ]
+        },
+        {
+            "CountryIso": "SZ",
+            "CountryName": "Eswatini",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "268",
+                    "MinimumLength": 11,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "SZ"
+            ]
+        },
+        {
+            "CountryIso": "TC",
+            "CountryName": "Turks and Caicos",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1649",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "TC"
+            ]
+        },
+        {
+            "CountryIso": "TD",
+            "CountryName": "Chad",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "235",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "TD"
+            ]
+        },
+        {
+            "CountryIso": "TE",
+            "CountryName": "TEST",
+            "InternationalDialingInformation": [],
+            "RegionCodes": [
+                "TE"
+            ]
+        },
+        {
+            "CountryIso": "TG",
+            "CountryName": "Togo",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "228",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "TG"
+            ]
+        },
+        {
+            "CountryIso": "TH",
+            "CountryName": "Thailand",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "66",
+                    "MinimumLength": 10,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "TH"
+            ]
+        },
+        {
+            "CountryIso": "TJ",
+            "CountryName": "Tajikistan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "992",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "TJ"
+            ]
+        },
+        {
+            "CountryIso": "TK",
+            "CountryName": "Tokelau",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "690",
+                    "MinimumLength": 7,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "TK"
+            ]
+        },
+        {
+            "CountryIso": "TL",
+            "CountryName": "Timor-Leste",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "670",
+                    "MinimumLength": 10,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "TL"
+            ]
+        },
+        {
+            "CountryIso": "TM",
+            "CountryName": "Turkmenistan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "993",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "TM"
+            ]
+        },
+        {
+            "CountryIso": "TN",
+            "CountryName": "Tunisia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "216",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "TN"
+            ]
+        },
+        {
+            "CountryIso": "TO",
+            "CountryName": "Tonga",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "676",
+                    "MinimumLength": 8,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "TO"
+            ]
+        },
+        {
+            "CountryIso": "TR",
+            "CountryName": "Turkey",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "90",
+                    "MinimumLength": 9,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "TR"
+            ]
+        },
+        {
+            "CountryIso": "TT",
+            "CountryName": "Trinidad and Tobago",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1868",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "TT"
+            ]
+        },
+        {
+            "CountryIso": "TV",
+            "CountryName": "Tuvalu",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "688",
+                    "MinimumLength": 8,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "TV"
+            ]
+        },
+        {
+            "CountryIso": "TW",
+            "CountryName": "Taiwan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "886",
+                    "MinimumLength": 10,
+                    "MaximumLength": 14
+                }
+            ],
+            "RegionCodes": [
+                "TW"
+            ]
+        },
+        {
+            "CountryIso": "TZ",
+            "CountryName": "Tanzania",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "255",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "TZ"
+            ]
+        },
+        {
+            "CountryIso": "UA",
+            "CountryName": "Ukraine",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "380",
+                    "MinimumLength": 12,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "UA"
+            ]
+        },
+        {
+            "CountryIso": "UG",
+            "CountryName": "Uganda",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "256",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "UG"
+            ]
+        },
+        {
+            "CountryIso": "US",
+            "CountryName": "United States",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1201",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1202",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1203",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1205",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1206",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1207",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1208",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1209",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1210",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1212",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1213",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1214",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1215",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1216",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1217",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1218",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1219",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1220",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1223",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1224",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1225",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1227",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1228",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1229",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1231",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1234",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1235",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1239",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1240",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1248",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1251",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1252",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1253",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1254",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1256",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1260",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1262",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1267",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1269",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1270",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1272",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1274",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1276",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1279",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1281",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1283",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1301",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1302",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1303",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1304",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1305",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1307",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1308",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1309",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1310",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1312",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1313",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1314",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1315",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1316",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1317",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1318",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1319",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1320",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1321",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1323",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1324",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1325",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1326",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1327",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1329",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1330",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1331",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1332",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1334",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1336",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1337",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1339",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1341",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1346",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1347",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1350",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1351",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1352",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1360",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1361",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1363",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1364",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1369",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1380",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1385",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1386",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1401",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1402",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1404",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1405",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1406",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1407",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1408",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1409",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1410",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1412",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1413",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1414",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1415",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1417",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1419",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1423",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1424",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1425",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1430",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1432",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1434",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1435",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1440",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1442",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1443",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1445",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1447",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1448",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1458",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1463",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1464",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1469",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1470",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1472",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1475",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1478",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1479",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1480",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1484",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1500",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1501",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1502",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1503",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1504",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1505",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1507",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1508",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1509",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1510",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1512",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1513",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1515",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1516",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1517",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1518",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1520",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1521",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1522",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1523",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1524",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1525",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1526",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1527",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1528",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1529",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1530",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1531",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1533",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1534",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1539",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1540",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1541",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1544",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1551",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1557",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1559",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1561",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1562",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1563",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1564",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1566",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1567",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1570",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1571",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1572",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1573",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1574",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1575",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1577",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1580",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1582",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1585",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1586",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1588",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1601",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1602",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1603",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1605",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1606",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1607",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1608",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1609",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1610",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1612",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1614",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1615",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1616",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1617",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1618",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1619",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1620",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1623",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1626",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1628",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1629",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1630",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1631",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1636",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1640",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1641",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1645",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1646",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1650",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1651",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1656",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1657",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1659",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1660",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1661",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1662",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1667",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1669",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1678",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1680",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1681",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1682",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1686",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1689",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1701",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1702",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1703",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1704",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1706",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1707",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1708",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1712",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1713",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1714",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1715",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1716",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1717",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1718",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1719",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1720",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1724",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1725",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1726",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1727",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1728",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1730",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1731",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1732",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1734",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1737",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1740",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1743",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1747",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1748",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1754",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1757",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1760",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1762",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1763",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1765",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1769",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1770",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1771",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1772",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1773",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1774",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1775",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1779",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1781",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1785",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1786",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1801",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1802",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1803",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1804",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1805",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1806",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1808",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1810",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1812",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1813",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1814",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1815",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1816",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1817",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1818",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1820",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1821",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1826",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1828",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1830",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1831",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1832",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1833",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1835",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1838",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1839",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1840",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1843",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1844",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1845",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1847",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1848",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1850",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1854",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1855",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1856",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1857",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1858",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1859",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1860",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1862",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1863",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1864",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1865",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1866",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1870",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1872",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1877",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1878",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1888",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1900",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1901",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1903",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1904",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1906",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1907",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1908",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1909",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1910",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1912",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1913",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1914",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1915",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1916",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1917",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1918",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1919",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1920",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1925",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1928",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1929",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1930",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1931",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1934",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1936",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1937",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1938",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1940",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1941",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1943",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1945",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1947",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1948",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1949",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1951",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1952",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1954",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1956",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1959",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1970",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1971",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1972",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1973",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1975",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1978",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1979",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1980",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1983",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1984",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1985",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1986",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                },
+                {
+                    "Prefix": "1989",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "US"
+            ]
+        },
+        {
+            "CountryIso": "UY",
+            "CountryName": "Uruguay",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "598",
+                    "MinimumLength": 7,
+                    "MaximumLength": 16
+                }
+            ],
+            "RegionCodes": [
+                "UY"
+            ]
+        },
+        {
+            "CountryIso": "UZ",
+            "CountryName": "Uzbekistan",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "998",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "UZ"
+            ]
+        },
+        {
+            "CountryIso": "VC",
+            "CountryName": "St. Vincent",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1784",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "VC"
+            ]
+        },
+        {
+            "CountryIso": "VE",
+            "CountryName": "Venezuela",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "58",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "VE"
+            ]
+        },
+        {
+            "CountryIso": "VG",
+            "CountryName": "British Virgin Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1284",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "VG"
+            ]
+        },
+        {
+            "CountryIso": "VI",
+            "CountryName": "US Virgin Islands",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "1340",
+                    "MinimumLength": 11,
+                    "MaximumLength": 11
+                }
+            ],
+            "RegionCodes": [
+                "VI"
+            ]
+        },
+        {
+            "CountryIso": "VN",
+            "CountryName": "Vietnam",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "84",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "VN"
+            ]
+        },
+        {
+            "CountryIso": "VU",
+            "CountryName": "Vanuatu",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "678",
+                    "MinimumLength": 8,
+                    "MaximumLength": 10
+                }
+            ],
+            "RegionCodes": [
+                "VU"
+            ]
+        },
+        {
+            "CountryIso": "WF",
+            "CountryName": "Wallis & Futuna",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "681",
+                    "MinimumLength": 9,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "WF"
+            ]
+        },
+        {
+            "CountryIso": "WS",
+            "CountryName": "Samoa",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "685",
+                    "MinimumLength": 8,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "WS"
+            ]
+        },
+        {
+            "CountryIso": "XG",
+            "CountryName": "Global",
+            "InternationalDialingInformation": [],
+            "RegionCodes": [
+                "XG"
+            ]
+        },
+        {
+            "CountryIso": "XK",
+            "CountryName": "Kosovo",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "383",
+                    "MinimumLength": 11,
+                    "MaximumLength": 15
+                }
+            ],
+            "RegionCodes": [
+                "XK"
+            ]
+        },
+        {
+            "CountryIso": "YE",
+            "CountryName": "Yemen",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "967",
+                    "MinimumLength": 10,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "YE"
+            ]
+        },
+        {
+            "CountryIso": "ZA",
+            "CountryName": "South Africa",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "27",
+                    "MinimumLength": 7,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "ZA"
+            ]
+        },
+        {
+            "CountryIso": "ZM",
+            "CountryName": "Zambia",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "260",
+                    "MinimumLength": 12,
+                    "MaximumLength": 12
+                }
+            ],
+            "RegionCodes": [
+                "ZM"
+            ]
+        },
+        {
+            "CountryIso": "ZW",
+            "CountryName": "Zimbabwe",
+            "InternationalDialingInformation": [
+                {
+                    "Prefix": "263",
+                    "MinimumLength": 8,
+                    "MaximumLength": 13
+                }
+            ],
+            "RegionCodes": [
+                "ZW"
+            ]
+        }
+    ]
+}

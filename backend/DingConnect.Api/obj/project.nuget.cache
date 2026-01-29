@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8YCe83lFEGs=",
+  "success": true,
+  "projectFilePath": "C:\\MyWorks\\H2Goals-2025\\DingConnect\\backend\\DingConnect.Api\\DingConnect.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abdullah.ghalib\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\abdullah.ghalib\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

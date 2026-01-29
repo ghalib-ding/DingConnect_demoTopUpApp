@@ -1,0 +1,5069 @@
+{
+    "ResultCode": 1,
+    "ErrorCodes": [],
+    "Items": [
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_50.00",
+            "LocalizationKey": "BD_AX_TopUp_50.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "50",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBDBD62853",
+            "LocalizationKey": "AXBDBD62853",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.75,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.75,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "75",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBDBD1485",
+            "LocalizationKey": "AXBDBD1485",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "80",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_100.00",
+            "LocalizationKey": "BD_AX_TopUp_100.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "100",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBDBD16342",
+            "LocalizationKey": "AXBDBD16342",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.24,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.24,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "125",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD47013",
+            "LocalizationKey": "AXBD47013",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 149,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 149,
+                "TaxRate": 0,
+                "SendValue": 1.48,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 149,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 149,
+                "TaxRate": 0,
+                "SendValue": 1.48,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "5GB + 100Min",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBDBD25183",
+            "LocalizationKey": "AXBDBD25183",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.59,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.59,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "160",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD18381",
+            "LocalizationKey": "AXBD18381",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 199,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 199,
+                "TaxRate": 0,
+                "SendValue": 1.98,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 199,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 199,
+                "TaxRate": 0,
+                "SendValue": 1.98,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "10GB+150Min",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_200.00",
+            "LocalizationKey": "BD_AX_TopUp_200.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "200",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBDBD61413",
+            "LocalizationKey": "AXBDBD61413",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.38,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.38,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "240",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBDBD15439",
+            "LocalizationKey": "AXBDBD15439",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.48,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.48,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "250",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD60842",
+            "LocalizationKey": "AXBD60842",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 297,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 297,
+                "TaxRate": 0,
+                "SendValue": 2.95,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 297,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 297,
+                "TaxRate": 0,
+                "SendValue": 2.95,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P15D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "4GB + 475Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD80795",
+            "LocalizationKey": "AXBD80795",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 298,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 298,
+                "TaxRate": 0,
+                "SendValue": 2.96,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 298,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 298,
+                "TaxRate": 0,
+                "SendValue": 2.96,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "4GB + 475Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_300.00",
+            "LocalizationKey": "BD_AX_TopUp_300.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "300",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBDBD40422",
+            "LocalizationKey": "AXBDBD40422",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.18,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.18,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "320",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD73097",
+            "LocalizationKey": "AXBD73097",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 397,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 397,
+                "TaxRate": 0,
+                "SendValue": 3.94,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 397,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 397,
+                "TaxRate": 0,
+                "SendValue": 3.94,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "8GB+200Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_6.00",
+            "LocalizationKey": "BD_AX_TopUp_6.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "BDT 400.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_500.00",
+            "LocalizationKey": "BD_AX_TopUp_500.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "500",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_9.00",
+            "LocalizationKey": "BD_AX_TopUp_9.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "BDT 600.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD65727",
+            "LocalizationKey": "AXBD65727",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 699,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 699,
+                "TaxRate": 0,
+                "SendValue": 6.94,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 699,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 699,
+                "TaxRate": 0,
+                "SendValue": 6.94,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "35GB + 550Min",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_750.00",
+            "LocalizationKey": "BD_AX_TopUp_750.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "750",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD47269",
+            "LocalizationKey": "AXBD47269",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 799,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 799,
+                "TaxRate": 0,
+                "SendValue": 7.93,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 799,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 799,
+                "TaxRate": 0,
+                "SendValue": 7.93,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "40GB+600Min",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "AXBD90983",
+            "LocalizationKey": "AXBD90983",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 999,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 999,
+                "TaxRate": 0,
+                "SendValue": 9.91,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 999,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 999,
+                "TaxRate": 0,
+                "SendValue": 9.91,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "65GB+1500Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "AXBD",
+            "SkuCode": "BD_AX_TopUp_15.00",
+            "LocalizationKey": "BD_AX_TopUp_15.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801600000000",
+            "DefaultDisplayText": "BDT 1000.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_50.00",
+            "LocalizationKey": "BD_BG_TopUp_50.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "50",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD22539",
+            "LocalizationKey": "BGBDBD22539",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 62,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 62,
+                "TaxRate": 0,
+                "SendValue": 0.62,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 62,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 62,
+                "TaxRate": 0,
+                "SendValue": 0.62,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "60",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD94527",
+            "LocalizationKey": "BGBD94527",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 69,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 69,
+                "TaxRate": 0,
+                "SendValue": 0.69,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 69,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 69,
+                "TaxRate": 0,
+                "SendValue": 0.69,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P1D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "2 GB - 24 Hours",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD49791",
+            "LocalizationKey": "BGBDBD49791",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.75,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.75,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "75",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD50428",
+            "LocalizationKey": "BGBDBD50428",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "80",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD79591",
+            "LocalizationKey": "BGBD79591",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 98,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 98,
+                "TaxRate": 0,
+                "SendValue": 0.98,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 98,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 98,
+                "TaxRate": 0,
+                "SendValue": 0.98,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "1GB + 30Mins - 7 Days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD67769",
+            "LocalizationKey": "BGBD67769",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 99,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 99,
+                "TaxRate": 0,
+                "SendValue": 0.99,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 99,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 99,
+                "TaxRate": 0,
+                "SendValue": 0.99,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P3D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "3GB - 72Hours",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_100.00",
+            "LocalizationKey": "BD_BG_TopUp_100.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "100",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD93372",
+            "LocalizationKey": "BGBDBD93372",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.24,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.24,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "125",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD32682",
+            "LocalizationKey": "BGBD32682",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 149,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 149,
+                "TaxRate": 0,
+                "SendValue": 1.48,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 149,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 149,
+                "TaxRate": 0,
+                "SendValue": 1.48,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "4 GB ",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD8571",
+            "LocalizationKey": "BGBDBD8571",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.59,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.59,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "160",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD73129",
+            "LocalizationKey": "BGBD73129",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 169,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 169,
+                "TaxRate": 0,
+                "SendValue": 1.68,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 169,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 169,
+                "TaxRate": 0,
+                "SendValue": 1.68,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "8GB ",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD16918",
+            "LocalizationKey": "BGBD16918",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 199,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 199,
+                "TaxRate": 0,
+                "SendValue": 1.98,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 199,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 199,
+                "TaxRate": 0,
+                "SendValue": 1.98,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "12GB",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_200.00",
+            "LocalizationKey": "BD_BG_TopUp_200.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "200",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD55655",
+            "LocalizationKey": "BGBDBD55655",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.38,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.38,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "240",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD8125",
+            "LocalizationKey": "BGBDBD8125",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.48,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.48,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "250",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD3817",
+            "LocalizationKey": "BGBD3817",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 299,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 299,
+                "TaxRate": 0,
+                "SendValue": 2.97,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 299,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 299,
+                "TaxRate": 0,
+                "SendValue": 2.97,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "3GB",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_300.00",
+            "LocalizationKey": "BD_BG_TopUp_300.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "300",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD76012",
+            "LocalizationKey": "BGBDBD76012",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.18,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.18,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "320",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD44970",
+            "LocalizationKey": "BGBD44970",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 348,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 348,
+                "TaxRate": 0,
+                "SendValue": 3.46,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 348,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 348,
+                "TaxRate": 0,
+                "SendValue": 3.46,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "3GB + 100Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD54834",
+            "LocalizationKey": "BGBD54834",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 399,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 399,
+                "TaxRate": 0,
+                "SendValue": 3.96,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 399,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 399,
+                "TaxRate": 0,
+                "SendValue": 3.96,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "8GB",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBDBD47440",
+            "LocalizationKey": "BGBDBD47440",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "400",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD17371",
+            "LocalizationKey": "BGBD17371",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 498,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 498,
+                "TaxRate": 0,
+                "SendValue": 4.94,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 498,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 498,
+                "TaxRate": 0,
+                "SendValue": 4.94,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "20GB + 300Min - 20 Days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD69498",
+            "LocalizationKey": "BGBD69498",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 499,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 499,
+                "TaxRate": 0,
+                "SendValue": 4.95,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 499,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 499,
+                "TaxRate": 0,
+                "SendValue": 4.95,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "20GB",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_500.00",
+            "LocalizationKey": "BD_BG_TopUp_500.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "500",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_9.00",
+            "LocalizationKey": "BD_BG_TopUp_9.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "BDT 600.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_750.00",
+            "LocalizationKey": "BD_BG_TopUp_750.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "750",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BGBD52041",
+            "LocalizationKey": "BGBD52041",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 998,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 998,
+                "TaxRate": 0,
+                "SendValue": 9.9,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 998,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 998,
+                "TaxRate": 0,
+                "SendValue": 9.9,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "50GB + 1500Mins - 30 Days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "BGBD",
+            "SkuCode": "BD_BG_TopUp_1000.00",
+            "LocalizationKey": "BD_BG_TopUp_1000.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801900000000",
+            "DefaultDisplayText": "1000",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp_50.00",
+            "LocalizationKey": "BD_GE_TopUp_50.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.54,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.54,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "50",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD83836",
+            "LocalizationKey": "GEBDBD83836",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 62,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 62,
+                "TaxRate": 0,
+                "SendValue": 0.66,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 62,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 62,
+                "TaxRate": 0,
+                "SendValue": 0.66,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "62",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD80",
+            "LocalizationKey": "GEBDBD80",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 65,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 65,
+                "TaxRate": 0,
+                "SendValue": 0.69,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 65,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 65,
+                "TaxRate": 0,
+                "SendValue": 0.69,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "65",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD46426",
+            "LocalizationKey": "GEBDBD46426",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "75",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD35423",
+            "LocalizationKey": "GEBDBD35423",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.85,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.85,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "80",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD16031",
+            "LocalizationKey": "GEBD16031",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 98,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 98,
+                "TaxRate": 0,
+                "SendValue": 1.04,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 98,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 98,
+                "TaxRate": 0,
+                "SendValue": 1.04,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P3D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "3 GB, 3 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp_100.00",
+            "LocalizationKey": "BD_GE_TopUp_100.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1.07,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1.07,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "100",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD70333",
+            "LocalizationKey": "GEBDBD70333",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.33,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.33,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "125",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD11513",
+            "LocalizationKey": "GEBDBD11513",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 130,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 130,
+                "TaxRate": 0,
+                "SendValue": 1.38,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 130,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 130,
+                "TaxRate": 0,
+                "SendValue": 1.38,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "130",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD68842",
+            "LocalizationKey": "GEBD68842",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 149,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 149,
+                "TaxRate": 0,
+                "SendValue": 1.58,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 149,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 149,
+                "TaxRate": 0,
+                "SendValue": 1.58,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "2 GB + 80 mins, 7 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD61211",
+            "LocalizationKey": "GEBDBD61211",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.7,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.7,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "160",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp",
+            "LocalizationKey": "BD_GE_TopUp",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1999,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1999,
+                "TaxRate": 0,
+                "SendValue": 21.2,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 188,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 188,
+                "TaxRate": 0,
+                "SendValue": 2,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "BDT 188.00-1999.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD9571",
+            "LocalizationKey": "GEBD9571",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 198,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 198,
+                "TaxRate": 0,
+                "SendValue": 2.1,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 198,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 198,
+                "TaxRate": 0,
+                "SendValue": 2.1,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "15 GB, 7 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp_200.00",
+            "LocalizationKey": "BD_GE_TopUp_200.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 2.13,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 2.13,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "200",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD3145",
+            "LocalizationKey": "GEBDBD3145",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.55,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.55,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "240",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD72802",
+            "LocalizationKey": "GEBD72802",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 249,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 249,
+                "TaxRate": 0,
+                "SendValue": 2.64,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 249,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 249,
+                "TaxRate": 0,
+                "SendValue": 2.64,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "50 GB, 7 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD26956",
+            "LocalizationKey": "GEBDBD26956",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.66,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.66,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "250",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD21690",
+            "LocalizationKey": "GEBD21690",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 298,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 298,
+                "TaxRate": 0,
+                "SendValue": 3.16,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 298,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 298,
+                "TaxRate": 0,
+                "SendValue": 3.16,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "3 GB, 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp_300.00",
+            "LocalizationKey": "BD_GE_TopUp_300.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 3.19,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 3.19,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "300",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD52792",
+            "LocalizationKey": "GEBDBD52792",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.4,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.4,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "320",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD84254",
+            "LocalizationKey": "GEBD84254",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 399,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 399,
+                "TaxRate": 0,
+                "SendValue": 4.23,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 399,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 399,
+                "TaxRate": 0,
+                "SendValue": 4.23,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "6 GB, 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBDBD49583",
+            "LocalizationKey": "GEBDBD49583",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 4.25,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 4.25,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "400",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD2447",
+            "LocalizationKey": "GEBD2447",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 499,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 499,
+                "TaxRate": 0,
+                "SendValue": 5.29,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 499,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 499,
+                "TaxRate": 0,
+                "SendValue": 5.29,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "15GB data, 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp_500.00",
+            "LocalizationKey": "BD_GE_TopUp_500.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 5.31,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 5.31,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "500",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD76524",
+            "LocalizationKey": "GEBD76524",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 749,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 749,
+                "TaxRate": 0,
+                "SendValue": 7.94,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 749,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 749,
+                "TaxRate": 0,
+                "SendValue": 7.94,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "90GB , 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp_750.00",
+            "LocalizationKey": "BD_GE_TopUp_750.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.96,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.96,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "750",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD81265",
+            "LocalizationKey": "GEBD81265",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 999,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 999,
+                "TaxRate": 0,
+                "SendValue": 10.59,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 999,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 999,
+                "TaxRate": 0,
+                "SendValue": 10.59,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "50 GB + 1500 Min + 500 SMS",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "BD_GE_TopUp_1000.00",
+            "LocalizationKey": "BD_GE_TopUp_1000.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 10.61,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 10.61,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "1000",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD58267",
+            "LocalizationKey": "GEBD58267",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1049,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1049,
+                "TaxRate": 0,
+                "SendValue": 11.12,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1049,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1049,
+                "TaxRate": 0,
+                "SendValue": 11.12,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "25 GB, Unlimited Validity",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD694",
+            "LocalizationKey": "GEBD694",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1199,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1199,
+                "TaxRate": 0,
+                "SendValue": 12.71,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1199,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1199,
+                "TaxRate": 0,
+                "SendValue": 12.71,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "120GB + 1800Mints + 500 SMS",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "GEBD",
+            "SkuCode": "GEBD66335",
+            "LocalizationKey": "GEBD66335",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1649,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1649,
+                "TaxRate": 0,
+                "SendValue": 17.48,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1649,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1649,
+                "TaxRate": 0,
+                "SendValue": 17.48,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801700000000",
+            "DefaultDisplayText": "50 GB, Unlimited Validity",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_50.00",
+            "LocalizationKey": "BD_RL_TopUp_50.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "50",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD97647",
+            "LocalizationKey": "RLBDBD97647",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 62,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 62,
+                "TaxRate": 0,
+                "SendValue": 0.62,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 62,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 62,
+                "TaxRate": 0,
+                "SendValue": 0.62,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "60",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD42263",
+            "LocalizationKey": "RLBDBD42263",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.75,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 75,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 75,
+                "TaxRate": 0,
+                "SendValue": 0.75,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "75",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD50825",
+            "LocalizationKey": "RLBDBD50825",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 80,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 80,
+                "TaxRate": 0,
+                "SendValue": 0.8,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "80",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD13650",
+            "LocalizationKey": "RLBDBD13650",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 88,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 88,
+                "TaxRate": 0,
+                "SendValue": 0.88,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 88,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 88,
+                "TaxRate": 0,
+                "SendValue": 0.88,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "88",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_100.00",
+            "LocalizationKey": "BD_RL_TopUp_100.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "100",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD29264",
+            "LocalizationKey": "RLBDBD29264",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.24,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 125,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 125,
+                "TaxRate": 0,
+                "SendValue": 1.24,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "125",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD49797",
+            "LocalizationKey": "RLBDBD49797",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.59,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 160,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 160,
+                "TaxRate": 0,
+                "SendValue": 1.59,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "160",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBD64298",
+            "LocalizationKey": "RLBD64298",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 168,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 168,
+                "TaxRate": 0,
+                "SendValue": 1.67,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 168,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 168,
+                "TaxRate": 0,
+                "SendValue": 1.67,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "7 GB, 7 Days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBD72560",
+            "LocalizationKey": "RLBD72560",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 198,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 198,
+                "TaxRate": 0,
+                "SendValue": 1.97,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 198,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 198,
+                "TaxRate": 0,
+                "SendValue": 1.97,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "15GB",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_200.00",
+            "LocalizationKey": "BD_RL_TopUp_200.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "200",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD30082",
+            "LocalizationKey": "RLBDBD30082",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.38,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 240,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 240,
+                "TaxRate": 0,
+                "SendValue": 2.38,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "240",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD14293",
+            "LocalizationKey": "RLBDBD14293",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.48,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 250,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 250,
+                "TaxRate": 0,
+                "SendValue": 2.48,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "250",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_300.00",
+            "LocalizationKey": "BD_RL_TopUp_300.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "300",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBD34556",
+            "LocalizationKey": "RLBD34556",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 308,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 308,
+                "TaxRate": 0,
+                "SendValue": 3.06,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 308,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 308,
+                "TaxRate": 0,
+                "SendValue": 3.06,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "6 GB",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD90400",
+            "LocalizationKey": "RLBDBD90400",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.18,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 320,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 320,
+                "TaxRate": 0,
+                "SendValue": 3.18,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "320",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBDBD18788",
+            "LocalizationKey": "RLBDBD18788",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "400",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBD38662",
+            "LocalizationKey": "RLBD38662",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 418,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 418,
+                "TaxRate": 0,
+                "SendValue": 4.15,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 418,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 418,
+                "TaxRate": 0,
+                "SendValue": 4.15,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "12GB",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBD4968",
+            "LocalizationKey": "RLBD4968",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 499,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 499,
+                "TaxRate": 0,
+                "SendValue": 4.95,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 499,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 499,
+                "TaxRate": 0,
+                "SendValue": 4.95,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "10GB+300Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_500.00",
+            "LocalizationKey": "BD_RL_TopUp_500.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "500",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_9.00",
+            "LocalizationKey": "BD_RL_TopUp_9.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "BDT 600.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_750.00",
+            "LocalizationKey": "BD_RL_TopUp_750.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "750",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBD78072",
+            "LocalizationKey": "RLBD78072",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 799,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 799,
+                "TaxRate": 0,
+                "SendValue": 7.93,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 799,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 799,
+                "TaxRate": 0,
+                "SendValue": 7.93,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "35GB+600Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "RLBD17588",
+            "LocalizationKey": "RLBD17588",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 999,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 999,
+                "TaxRate": 0,
+                "SendValue": 9.91,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 999,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 999,
+                "TaxRate": 0,
+                "SendValue": 9.91,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "50GB+1500Mins",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "RLBD",
+            "SkuCode": "BD_RL_TopUp_1000.00",
+            "LocalizationKey": "BD_RL_TopUp_1000.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801800000000",
+            "DefaultDisplayText": "997",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBD51026",
+            "LocalizationKey": "TQBD51026",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 27,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 27,
+                "TaxRate": 0,
+                "SendValue": 0.27,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 27,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 27,
+                "TaxRate": 0,
+                "SendValue": 0.27,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "Bornomala package",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "BD_TQ_TopUp_0.75",
+            "LocalizationKey": "BD_TQ_TopUp_0.75",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 50,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 50,
+                "TaxRate": 0,
+                "SendValue": 0.5,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "BDT 50.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBDBD66348",
+            "LocalizationKey": "TQBDBD66348",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 53,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 53,
+                "TaxRate": 0,
+                "SendValue": 0.53,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 53,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 53,
+                "TaxRate": 0,
+                "SendValue": 0.53,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "1 GB for 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBD12595",
+            "LocalizationKey": "TQBD12595",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 67,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 67,
+                "TaxRate": 0,
+                "SendValue": 0.67,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 67,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 67,
+                "TaxRate": 0,
+                "SendValue": 0.67,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P7D",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "5.0 GB, 7 Days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBDBD68094",
+            "LocalizationKey": "TQBDBD68094",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 100,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 100,
+                "TaxRate": 0,
+                "SendValue": 1,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "100",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBDBD47038",
+            "LocalizationKey": "TQBDBD47038",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 200,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 200,
+                "TaxRate": 0,
+                "SendValue": 1.99,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "200",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBDBD25692",
+            "LocalizationKey": "TQBDBD25692",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 259,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 259,
+                "TaxRate": 0,
+                "SendValue": 2.57,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 259,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 259,
+                "TaxRate": 0,
+                "SendValue": 2.57,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "15 GB, 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "BD_TQ_TopUp_4.50",
+            "LocalizationKey": "BD_TQ_TopUp_4.50",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 300,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 300,
+                "TaxRate": 0,
+                "SendValue": 2.98,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "300",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBD72247",
+            "LocalizationKey": "TQBD72247",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 359,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 359,
+                "TaxRate": 0,
+                "SendValue": 3.56,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 359,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 359,
+                "TaxRate": 0,
+                "SendValue": 3.56,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "30 GB, 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "BD_TQ_TopUP_6.00",
+            "LocalizationKey": "BD_TQ_TopUP_6.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 400,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 400,
+                "TaxRate": 0,
+                "SendValue": 3.97,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "400",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBD30460",
+            "LocalizationKey": "TQBD30460",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 419,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 419,
+                "TaxRate": 0,
+                "SendValue": 4.16,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 419,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 419,
+                "TaxRate": 0,
+                "SendValue": 4.16,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Data"
+            ],
+            "ValidityPeriodIso": "P30D",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "45 GB, 30 days",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "BD_TQ_TOPUP_7.50",
+            "LocalizationKey": "BD_TQ_TOPUP_7.50",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 500,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 500,
+                "TaxRate": 0,
+                "SendValue": 4.96,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "500",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "BD_TQ_TopUp_9.00",
+            "LocalizationKey": "BD_TQ_TopUp_9.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 600,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 600,
+                "TaxRate": 0,
+                "SendValue": 5.95,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "BDT 600.00",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "TQBDBD55880",
+            "LocalizationKey": "TQBDBD55880",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 750,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 750,
+                "TaxRate": 0,
+                "SendValue": 7.44,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "750",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        },
+        {
+            "ProviderCode": "TQBD",
+            "SkuCode": "BD_TQ_TopUp_15.00",
+            "LocalizationKey": "BD_TQ_TopUp_15.00",
+            "SettingDefinitions": [],
+            "Maximum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "Minimum": {
+                "CustomerFee": 0,
+                "DistributorFee": 0,
+                "ReceiveValue": 1000,
+                "ReceiveCurrencyIso": "BDT",
+                "ReceiveValueExcludingTax": 1000,
+                "TaxRate": 0,
+                "SendValue": 9.92,
+                "SendCurrencyIso": "USD"
+            },
+            "CommissionRate": 0.03,
+            "ProcessingMode": "Instant",
+            "RedemptionMechanism": "Immediate",
+            "Benefits": [
+                "Mobile",
+                "Minutes"
+            ],
+            "ValidityPeriodIso": "",
+            "UatNumber": "8801500000000",
+            "DefaultDisplayText": "1000",
+            "RegionCode": "BD",
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LookupBillsRequired": false
+        }
+    ]
+}

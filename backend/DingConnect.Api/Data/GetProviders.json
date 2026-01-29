@@ -1,0 +1,76 @@
+{
+    "ResultCode": 1,
+    "ErrorCodes": [],
+    "Items": [
+        {
+            "ProviderCode": "AXBD",
+            "CountryIso": "BD",
+            "Name": "Airtel Bangladesh",
+            "ValidationRegex": "^88016[0-9]{8}$",
+            "CustomerCareNumber": "121",
+            "RegionCodes": [
+                "BD"
+            ],
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LogoUrl": "https://imagerepo.ding.com/logo/AX/BD.png"
+        },
+        {
+            "ProviderCode": "BGBD",
+            "CountryIso": "BD",
+            "Name": "Banglalink Bangladesh",
+            "ValidationRegex": "^8800?([0-9]{10})$",
+            "CustomerCareNumber": "121",
+            "RegionCodes": [
+                "BD"
+            ],
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LogoUrl": "https://imagerepo.ding.com/logo/BG/BD.png"
+        },
+        {
+            "ProviderCode": "GEBD",
+            "CountryIso": "BD",
+            "Name": "Grameenphone Bangladesh",
+            "ValidationRegex": "^8800?([0-9]{10})$",
+            "CustomerCareNumber": "121",
+            "RegionCodes": [
+                "BD"
+            ],
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LogoUrl": "https://imagerepo.ding.com/logo/GE/BD.png"
+        },
+        {
+            "ProviderCode": "RLBD",
+            "CountryIso": "BD",
+            "Name": "Robi Bangladesh",
+            "ValidationRegex": "^8800?([0-9]{10})$",
+            "CustomerCareNumber": "121",
+            "RegionCodes": [
+                "BD"
+            ],
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LogoUrl": "https://imagerepo.ding.com/logo/RL/BD.png"
+        },
+        {
+            "ProviderCode": "TQBD",
+            "CountryIso": "BD",
+            "Name": "Teletalk Bangladesh",
+            "ValidationRegex": "^8800?([0-9]{10})$",
+            "CustomerCareNumber": "121",
+            "RegionCodes": [
+                "BD"
+            ],
+            "PaymentTypes": [
+                "Prepaid"
+            ],
+            "LogoUrl": "https://imagerepo.ding.com/logo/TQ/BD.png"
+        }
+    ]
+}

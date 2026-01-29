@@ -1,0 +1,6441 @@
+{
+    "ResultCode": 1,
+    "ErrorCodes": [],
+    "Items": [
+        {
+            "ProviderCode": "0131B5MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "013F64EC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "04PR",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "05PR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "06JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "09JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0C00A6PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0CCO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0DIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0EJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0FGR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0GKH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0HFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0IMM",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0JMM",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0KNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0LLU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0MMA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0NLU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0PIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0QIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0RGM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0RSL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0SPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0TLA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0UGM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0USL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0VGM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0WMW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0XAU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0XFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0XGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0XPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0XPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0YFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "0ZFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "10JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "11ZW",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "13JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "14JM",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "15JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "18MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1AIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1CUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1DIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1E3143FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1FCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1GMZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1IIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1JFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1KPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1LAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1LFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1LGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1LPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1MSG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1NMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1OSR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1PBJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1QBJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1SIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1TLA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1UIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1VIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "1ZTG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "240F74EC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2584D7AT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "25MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2603F4PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2AAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2AES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2AFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2AGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2AIN",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2AMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2APT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2ASA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2AUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2CIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2FKM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2GCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2GES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2GFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2GIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2GJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2HJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2IJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2JJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2KJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2LJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2MZM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2NSN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2PCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2QCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2RKZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2SID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2VAF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2VJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2VMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2VPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2VUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "2XID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3329A5HK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "34BF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "35CI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "36GH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3887A0PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "38CU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "39EG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3AKZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3C689AEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3CCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3DPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3FPE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3GAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3GSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3HSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3IEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3JKG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3KPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3LBQ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3LCW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3LMF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3MPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3NAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3OAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3QJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3RJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3SAU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3SSG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3VMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3YIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "3ZIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "40MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "41JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "42MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "454973PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "47MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4AKZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4CIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4EHK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4FAZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4GAZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4HGH",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4ICU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4JSE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4KSE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4NSE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4PMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4QMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4RAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4RPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4RSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4RUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4SPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4TCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4VGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4VNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4WGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4WNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4XNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4YUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "4ZMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "52MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "54MX",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "58A487PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "59E854AT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5ANG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5CMR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5D3E95PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5DJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5E4962EC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5EJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5FMR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5GMR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5HMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5IMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5JMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5KMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5LMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5MMR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5NMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5OMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5PAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5PEG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5PIQ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5PJO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5PKW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5PLB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5POM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5PSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5QMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5RBH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5SPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5TJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5VMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5WMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5XLA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5YMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "5ZLA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "62F0C7HK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6338CCPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "64MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "670C33MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "67JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6920C1PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6AKE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6CMW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6DJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6EMZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6FZW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6GZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6HTD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6ITD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6LLR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6NNP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6UCN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6VCN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "6WCN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "71JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "72MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7312D4PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7371DBPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "747938FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "74MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "75PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "77JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "78MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7CEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7DHT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7FE970IT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7FST",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7GMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7IUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7MMR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "7NNP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "81FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "81MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "82MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "843BAEEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "84MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "85JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "884A49PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "88513DPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8CEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8DHT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8E7633PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8FUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8INE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8LJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8MMR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8NNP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8OGA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8PJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8RZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8TZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "8VZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "93A865AO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "94DO",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "99MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9AAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9BDF1DAO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9BGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9CMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9CUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9DAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9EEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9FAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9GJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9HIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9IMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9JMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9KAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9LMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9MNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9NUS",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9OUS",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9PAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9PBH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9PJO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9PKW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9POM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9PQA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9QPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9RUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9SUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9TLU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9UPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9VDO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9WPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9XPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9YPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "9ZJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "A3US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "A4US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "A5AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "A5IN",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "A7JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "A9DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AALB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ABC380PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ABUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ACIQ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AD43BBPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AEID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AFCD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AFGM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AFSL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AHSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AICD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AIGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AIIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AIKE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AILK",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AIMG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AIMW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AITD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AITZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AIZM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AJID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AMUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "APFR",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ASES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ATPR",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ATUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AVTR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AWAF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AXBD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "AYDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B0DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B144BBPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B1JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B2MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B4AF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B5BE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B5DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B6DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B7DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B8BS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B8E50EEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "B9GE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BA348CEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BBJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDAG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDAI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDAN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDAW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDBB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDBM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDDM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDFJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDGD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDGF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDGP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDGY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDHT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDKN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDKY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDLC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDMQ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDNR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDPG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDSR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDTC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDTO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDVC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDVG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BDVU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BE76C1PK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BEAM",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BEGE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BEKG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BEKZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BETJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BEUZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BFAZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BGBD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BHET",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BIGE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BKUS",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BLIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BMTJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BOAU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BOUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BPZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BQWS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BRJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BSDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BTJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BVBH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BXCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "BZPE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C07B28AO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C1CN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C2CN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C3DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C4DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C5DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C6DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C7DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C8DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "C9CU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CA9981EC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CBBCFACM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CBCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CBPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CCTO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CED89FPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CEZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CFGR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CFRO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CGKH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CHGN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CHZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CICM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CJTD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CKCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLAR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLBR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLCR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLDO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLGT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLHN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLNI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLPA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLPE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLPR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLPY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CLUY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CMGN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CMLR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CNMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "COCO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CPJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CQVE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CREC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CTBE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CUCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CVCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWAG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWAI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWBB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWDM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWGD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWKN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWKY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWLC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWMS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWTC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWVC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CWVG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXAG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXAI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXBB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXDM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXGD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXKN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXKY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXLC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXMS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXTC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXVC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CXVG",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "CYCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "D0HT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "D2HT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "D3DO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "D5AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "D6BT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "D7HT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "D8DO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DATO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DBAG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DBGY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DBHT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DBJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DBSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DBTT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCAG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCAI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCAW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCBB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCBM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCBQ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCCW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCDM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCFJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCGD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCGF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCGP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCGY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCHT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCKN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCKY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCLC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCMQ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCMS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCNR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCPA",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCPG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCSR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCTC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCTO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCTT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCVC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCVG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCVU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DCWS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DDHT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DEUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DFCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DGLK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DHMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DIMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DJDZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DKAS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DMLB",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DNAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DNIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DOLB",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DPLC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DPPG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DPWS",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DQIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DRJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DSES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DSIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DTMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DUAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DVVE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DWPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DXCD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "DYAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E0PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E1DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E2JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E3JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E46C7DPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E4JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E5AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E6AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E7US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "E9BW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EAUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EBCO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ECBI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ECZW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EDGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EEGB",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EFET",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EIET",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EJMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EMAL",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ENBO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EPDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EREC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESAU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESCH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ESSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ETAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ETAF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ETEG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ETNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EUPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EXID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EZCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "EZPE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F03B29CW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F0NG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F1DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F2DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F3IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F4CO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F5CO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F7JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "F9BF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FAAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FCCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FEUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FFCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FHFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FHMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FHPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FHUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FIUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FJCO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FKCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FMCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FPMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FRSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FSES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FUAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FVPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FWIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FYDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "FZCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G0PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G1US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G2GH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G3GE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G4GE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G5GB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G6GM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "G7GN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GAGM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GBPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GCGN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GDJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GEBD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GFJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GGGE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GHGT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GLGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GLNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GMVN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GOCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GOGE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GPAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GPFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GPGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GPMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GPSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GPTR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GPUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GQJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GSES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GSNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GTGY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GVIN",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GXGW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GYSL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "GZTG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "H1FR",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "H3JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "H4JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "H5ES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "H7US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HAAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HBUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HCUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HEPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HGUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HHMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HICU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HJIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HKIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HLNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HOSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HQCI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HQGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HQNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HRSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HSLK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HTAT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HTGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HTID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HTIE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HWIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "HZTZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "I0MA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "I1IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "I2US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "I3US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "I5AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "I6AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "I7AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IAAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IACA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IAFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IAGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IAJP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IASA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IATR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IAUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IBQA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ICMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IHIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IMBR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IMIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "INMA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IPXK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IQBJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IRCI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IUMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "IVMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "J5GT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "J7IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "JAAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "JBSA",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "JCMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "JDEG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "JPJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K1JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K3SE",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K4GE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K5IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K6IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K7IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K8IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K9JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "K9MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KAKZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KBCR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KCCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KDDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KEUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KFFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KGIE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KHMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KHPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KIPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KKIQ",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KTKE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KUCH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KVCH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KWCH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "KXCH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "L0FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "L1US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "L2IE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "L3US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "L4AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "L5AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LAFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LBLR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LCLR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LDFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LEFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LFFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LGGE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LJAF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LKIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LOLR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LPFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LRES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LSES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LTML",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LWUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LXIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYAU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYBE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYCH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYIE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LYUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "LZUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M0MY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M1GE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M2GE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M3DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M4DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M4GW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M5DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M6KG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M7JM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "M9BW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MBPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MCMD",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MDDZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MEPA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MFVN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MHPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MIMA",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MKMZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MLIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MLSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MMMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MNIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MOMA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MPWS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MRTJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MSLK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTAF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTBJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTCG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTCI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTCM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTCY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTGN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTGW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTRW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTSZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTUG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MTZM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MUPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MVBJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MVCF",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MVCI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MVNE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MVTD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MVTG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MWPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MXMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MYTH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "MZUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N0NP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N1NI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N2HT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N3NG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N3ZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N4NG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N5GH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N6GH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N8CI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "N9SZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NAUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NBUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NCNP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NDUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NENP",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NFUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NGUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NHUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NITH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NJJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NMHT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NOPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NSNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NTAR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NTMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NUCU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NVBO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NXMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NYAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NYMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NYPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NYSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NYTR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NYUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NZAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "NZSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O1DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O2CZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O2DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O2GB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O3DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O3NL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O4DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O5KM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "O7GN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OAMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OBFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OCMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ODIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OEDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OGJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OHMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OIBR",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OKCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OMOM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ONBF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OODZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OOMM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OOOM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OOQA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OPBF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OPCI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OPGW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OPML",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OPSL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OPSN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORAM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORBE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORBF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORBW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORCD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORCF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORCI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORCM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORDO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OREG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORGN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORGW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORJO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORLU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORMA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORMD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORMG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORML",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORNE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORRO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORSL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORSN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ORTN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OTDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OXKG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OYJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "OZCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P0UZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P1PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P2PA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P3PA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P4US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P5US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P6US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "P7US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PAUS",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PBCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PEUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PFMM",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PGUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PHSN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PKJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PLPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PMUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNBH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNKW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNLB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNOM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNQA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PNUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PPUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PQGT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PQHN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PQSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PRAR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PRPY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PSPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PUUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PWPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PXBE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PYIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "PZSN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Q0PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "QBAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "QBUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "QDUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "QLGM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "QLSL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "QOIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "R0AU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "R1DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "R2US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "R6DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RCMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RGCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RHAF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RISV",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RJIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RLBD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RMAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RPES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RWJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "RZUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S0CA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S1SG",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S2FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S3SN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S4SN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S5CR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S5GT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S5HN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S5NI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S5SV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S6SA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S8FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "S9TZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SAKE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SBBZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SCKH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SDMR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SESA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SFYE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SGSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SHSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SJGT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SKIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SMPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SNUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SSDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SSES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "STPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SUPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SVJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SXUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "SZUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T0US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T1HN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T2LT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T4TJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T5TH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T6TH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T7TH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T8US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "T9US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TACO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TBBZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TCMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TDMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TEMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFAR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFCO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFCR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFGT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFNI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFPE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFUY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TFVE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TGGT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TGHN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TGRW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TGSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "THPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TIBO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TICO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TIGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TINI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TIPA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TIPY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TISN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TISV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TITZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TJMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TKID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TLCZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TLDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TLGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TLNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TLPR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TLUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TMLB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TMPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TNBT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TOPY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TPMM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TPPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TQBD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TRMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TTTT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TUTN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TVID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TWTN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TYCO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "TZTR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U0UZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U2CV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U4UY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U6GB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U7UZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U8MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U8US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U9MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "U9US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UAJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UBJM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UDTG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UFPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UIMD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UJJO",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UKUZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ULUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UMCN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UNMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UOMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UQSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "USES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UTUG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UUUZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UWPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UYMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "UZPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V0VU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V1PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V3PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V4PH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V6DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V7DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V8KW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "V9GH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VAFJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VCAM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VDCD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VDMZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VDTZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VDZA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VENG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFAL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFAU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFCZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFEG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFFJ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFGH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFGR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFIE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFIN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFKI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFOM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFPG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFQA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFRO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VFTR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VGFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VGNL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VHVN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VIKW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VJPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VKPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VLVN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VMCV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VNVN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VOBR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VPPY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VQUG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRCO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRPL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VRUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VTMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VUCV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VVDO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VWUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VXCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VYDE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "VZUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "W1UG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "W2FR",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "W3CH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "W4XK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "W5SN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "W8IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "W9IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WAUG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WCFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WCGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WIGR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WIIT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WJMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WKKW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WMUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WNNG",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WOCL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WQNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WRNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WSKY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WTKW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WTPS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WUNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WVNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WWBI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "WYNG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X1ET",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X2US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X3US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X4US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X5US",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X6US",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X7US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X8US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9CA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9EG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9GB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9IE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9MA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9QA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9SA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "X9US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XABS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XBBS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XCSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XDMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XMML",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XOMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XPSN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XTPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XUAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XUFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XUMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XUPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XUSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XUUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XZCR",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XZMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XZNI",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "XZSV",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Y0ID",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Y1FR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Y6EC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Y9IN",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YAAU",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YCYE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YDMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YEGB",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YFMY",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YLPH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YMYE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YRNA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YSES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YTFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YUES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "YXNA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z0ZW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z6BF",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z7SL",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z8EC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9AE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9BH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9DE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9KW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9MX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9OM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9PT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9QA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9SA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9TR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "Z9US",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZABH",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZAKW",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZANG",
+            "IsProcessingTransfers": false,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZCTG",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZEAZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZJJO",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZKSA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZMZM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZNPK",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZOAE",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZPML",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZQFR",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZQMX",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZQPT",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZQUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZTTZ",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZUUS",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZVCA",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZWSD",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZXEC",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZXES",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        },
+        {
+            "ProviderCode": "ZYGM",
+            "IsProcessingTransfers": true,
+            "Message": ""
+        }
+    ]
+}

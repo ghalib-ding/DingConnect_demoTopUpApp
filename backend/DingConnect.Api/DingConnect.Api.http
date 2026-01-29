@@ -1,0 +1,6 @@
+@DingConnect.Api_HostAddress = http://localhost:5216
+
+GET {{DingConnect.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

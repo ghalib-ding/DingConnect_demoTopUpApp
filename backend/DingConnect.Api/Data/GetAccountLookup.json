@@ -1,0 +1,12 @@
+{
+    "CountryIso": "BD",
+    "AccountNumberNormalized": "8801749546568",
+    "Items": [
+        {
+            "ProviderCode": "GEBD",
+            "RegionCode": "BD"
+        }
+    ],
+    "ResultCode": 1,
+    "ErrorCodes": []
+}

@@ -1,0 +1,642 @@
+{
+    "ResultCode": 1,
+    "ErrorCodes": [],
+    "Items": [
+        {
+            "CurrencyIso": "AED",
+            "CurrencyName": "UAE dirham"
+        },
+        {
+            "CurrencyIso": "AFN",
+            "CurrencyName": "Afghani"
+        },
+        {
+            "CurrencyIso": "ALL",
+            "CurrencyName": "Albanian Lek"
+        },
+        {
+            "CurrencyIso": "AMD",
+            "CurrencyName": "Dram"
+        },
+        {
+            "CurrencyIso": "ANG",
+            "CurrencyName": "Netherlands Antillean Guilder"
+        },
+        {
+            "CurrencyIso": "AOA",
+            "CurrencyName": "Angolan Kwanza"
+        },
+        {
+            "CurrencyIso": "ARS",
+            "CurrencyName": "Argentine Peso"
+        },
+        {
+            "CurrencyIso": "AUD",
+            "CurrencyName": "Australian Dollar"
+        },
+        {
+            "CurrencyIso": "AWG",
+            "CurrencyName": "Aruban Florin"
+        },
+        {
+            "CurrencyIso": "AZN",
+            "CurrencyName": "Azerbaijani manat"
+        },
+        {
+            "CurrencyIso": "BAM",
+            "CurrencyName": "Bosnia & Herzegovina Convertible Marks"
+        },
+        {
+            "CurrencyIso": "BBD",
+            "CurrencyName": "Barbados Dollar"
+        },
+        {
+            "CurrencyIso": "BDT",
+            "CurrencyName": "Bangladeshi Taka"
+        },
+        {
+            "CurrencyIso": "BHD",
+            "CurrencyName": "Bahraini Dinar"
+        },
+        {
+            "CurrencyIso": "BIF",
+            "CurrencyName": "Burundi franc"
+        },
+        {
+            "CurrencyIso": "BMD",
+            "CurrencyName": "Bermudian dollar"
+        },
+        {
+            "CurrencyIso": "BND",
+            "CurrencyName": "Brunei Dollar"
+        },
+        {
+            "CurrencyIso": "BOB",
+            "CurrencyName": "Boliviano"
+        },
+        {
+            "CurrencyIso": "BRL",
+            "CurrencyName": "Brazilian Real"
+        },
+        {
+            "CurrencyIso": "BSD",
+            "CurrencyName": "Bahamian Dollar"
+        },
+        {
+            "CurrencyIso": "BTN",
+            "CurrencyName": "Bhutanese Ngultrum"
+        },
+        {
+            "CurrencyIso": "BWP",
+            "CurrencyName": "Botswana Pula"
+        },
+        {
+            "CurrencyIso": "BYN",
+            "CurrencyName": "Belarusian rubles"
+        },
+        {
+            "CurrencyIso": "BYR",
+            "CurrencyName": "Belarusian ruble"
+        },
+        {
+            "CurrencyIso": "BZD",
+            "CurrencyName": "Belize Dollar"
+        },
+        {
+            "CurrencyIso": "CAD",
+            "CurrencyName": "Canadian Dollar"
+        },
+        {
+            "CurrencyIso": "CDF",
+            "CurrencyName": "Congolese Franc"
+        },
+        {
+            "CurrencyIso": "CHF",
+            "CurrencyName": "Swiss franc"
+        },
+        {
+            "CurrencyIso": "CLP",
+            "CurrencyName": "Chilean Peso"
+        },
+        {
+            "CurrencyIso": "CNY",
+            "CurrencyName": "Chinese Renminbi"
+        },
+        {
+            "CurrencyIso": "COP",
+            "CurrencyName": "Peso"
+        },
+        {
+            "CurrencyIso": "CRC",
+            "CurrencyName": "Costa Rican Colon"
+        },
+        {
+            "CurrencyIso": "CUC",
+            "CurrencyName": "Cuban Peso"
+        },
+        {
+            "CurrencyIso": "CUP",
+            "CurrencyName": "Cuban National Peso"
+        },
+        {
+            "CurrencyIso": "CVE",
+            "CurrencyName": "Cape Verdean Escudo"
+        },
+        {
+            "CurrencyIso": "CZK",
+            "CurrencyName": "Czech koruna"
+        },
+        {
+            "CurrencyIso": "DJF",
+            "CurrencyName": "Djibouti Franc"
+        },
+        {
+            "CurrencyIso": "DKK",
+            "CurrencyName": "Danish Krone"
+        },
+        {
+            "CurrencyIso": "DOP",
+            "CurrencyName": "Dominican R. Peso"
+        },
+        {
+            "CurrencyIso": "DZD",
+            "CurrencyName": "Algerian Dinar"
+        },
+        {
+            "CurrencyIso": "EGP",
+            "CurrencyName": "Egyptian Pound"
+        },
+        {
+            "CurrencyIso": "ETB",
+            "CurrencyName": "Ethiopian Birr"
+        },
+        {
+            "CurrencyIso": "EUR",
+            "CurrencyName": "Euro"
+        },
+        {
+            "CurrencyIso": "FJD",
+            "CurrencyName": "Fijian dollar"
+        },
+        {
+            "CurrencyIso": "FKP",
+            "CurrencyName": "Falklands Islands Pound"
+        },
+        {
+            "CurrencyIso": "GBP",
+            "CurrencyName": "United Kingdom Pound"
+        },
+        {
+            "CurrencyIso": "GEL",
+            "CurrencyName": "Georgian Lari"
+        },
+        {
+            "CurrencyIso": "GHS",
+            "CurrencyName": "Ghana Cedi"
+        },
+        {
+            "CurrencyIso": "GIP",
+            "CurrencyName": "Gibraltar Pound"
+        },
+        {
+            "CurrencyIso": "GMD",
+            "CurrencyName": "Gambian Dalasi"
+        },
+        {
+            "CurrencyIso": "GNF",
+            "CurrencyName": "Guinea Franc"
+        },
+        {
+            "CurrencyIso": "GTQ",
+            "CurrencyName": "Guatemalan Quetzal"
+        },
+        {
+            "CurrencyIso": "GYD",
+            "CurrencyName": "Guyanese Dollar"
+        },
+        {
+            "CurrencyIso": "HKD",
+            "CurrencyName": "Hong Kong dollar"
+        },
+        {
+            "CurrencyIso": "HNL",
+            "CurrencyName": "Honduran Lempira"
+        },
+        {
+            "CurrencyIso": "HRK",
+            "CurrencyName": "Croatian Kuna"
+        },
+        {
+            "CurrencyIso": "HTG",
+            "CurrencyName": "Haitian Gourde"
+        },
+        {
+            "CurrencyIso": "IDR",
+            "CurrencyName": "Rupiah"
+        },
+        {
+            "CurrencyIso": "ILS",
+            "CurrencyName": "Israeli Shekel"
+        },
+        {
+            "CurrencyIso": "INR",
+            "CurrencyName": "Indian Rupee"
+        },
+        {
+            "CurrencyIso": "IQD",
+            "CurrencyName": "Iraqi Dinar"
+        },
+        {
+            "CurrencyIso": "IRR",
+            "CurrencyName": "Iranian Rial"
+        },
+        {
+            "CurrencyIso": "ISK",
+            "CurrencyName": "Iceland Krona"
+        },
+        {
+            "CurrencyIso": "JMD",
+            "CurrencyName": "Jamaican Dollar"
+        },
+        {
+            "CurrencyIso": "JOD",
+            "CurrencyName": "Jordanian dinar"
+        },
+        {
+            "CurrencyIso": "JPY",
+            "CurrencyName": "Japanese Yen"
+        },
+        {
+            "CurrencyIso": "KES",
+            "CurrencyName": "Kenyan Shilling"
+        },
+        {
+            "CurrencyIso": "KGS",
+            "CurrencyName": "Kyrgyzstani som"
+        },
+        {
+            "CurrencyIso": "KMF",
+            "CurrencyName": "Comorian Franc"
+        },
+        {
+            "CurrencyIso": "KPW",
+            "CurrencyName": "North Korean Wong"
+        },
+        {
+            "CurrencyIso": "KRW",
+            "CurrencyName": "South Korean Wong"
+        },
+        {
+            "CurrencyIso": "KWD",
+            "CurrencyName": "Kuwaiti dinar"
+        },
+        {
+            "CurrencyIso": "KYD",
+            "CurrencyName": "Cayman Islands dollar"
+        },
+        {
+            "CurrencyIso": "KZT",
+            "CurrencyName": "Kazakhstani tenge"
+        },
+        {
+            "CurrencyIso": "LAK",
+            "CurrencyName": "Laos kip"
+        },
+        {
+            "CurrencyIso": "LKR",
+            "CurrencyName": "Sri Lankan rupee"
+        },
+        {
+            "CurrencyIso": "LRD",
+            "CurrencyName": "Liberian dollar"
+        },
+        {
+            "CurrencyIso": "LSL",
+            "CurrencyName": "Lesotho Loti"
+        },
+        {
+            "CurrencyIso": "LTL",
+            "CurrencyName": "Lithuanian Litas"
+        },
+        {
+            "CurrencyIso": "LYD",
+            "CurrencyName": "Libyan dinar"
+        },
+        {
+            "CurrencyIso": "MAD",
+            "CurrencyName": "Moroccan Dirham"
+        },
+        {
+            "CurrencyIso": "MDL",
+            "CurrencyName": "Moldovan Leu"
+        },
+        {
+            "CurrencyIso": "MGA",
+            "CurrencyName": "Malagasy Ariary"
+        },
+        {
+            "CurrencyIso": "MKD",
+            "CurrencyName": "Macedonian denar"
+        },
+        {
+            "CurrencyIso": "MMK",
+            "CurrencyName": "Burmese kyat"
+        },
+        {
+            "CurrencyIso": "MNT",
+            "CurrencyName": "Mongolian Tugrik"
+        },
+        {
+            "CurrencyIso": "MOP",
+            "CurrencyName": "Macanese Pataca"
+        },
+        {
+            "CurrencyIso": "MRO",
+            "CurrencyName": "Mauritanian Ouguiya"
+        },
+        {
+            "CurrencyIso": "MRU",
+            "CurrencyName": "Mauritanian Ouguiya (New)"
+        },
+        {
+            "CurrencyIso": "MUR",
+            "CurrencyName": "Mauritius Rupee"
+        },
+        {
+            "CurrencyIso": "MVR",
+            "CurrencyName": "Maldives Rufiyaa"
+        },
+        {
+            "CurrencyIso": "MWK",
+            "CurrencyName": "Malawian Kwacha"
+        },
+        {
+            "CurrencyIso": "MXN",
+            "CurrencyName": "Mexican Peso"
+        },
+        {
+            "CurrencyIso": "MYR",
+            "CurrencyName": "Ringgit"
+        },
+        {
+            "CurrencyIso": "MZN",
+            "CurrencyName": "Mozambique New Metical"
+        },
+        {
+            "CurrencyIso": "NAD",
+            "CurrencyName": "Namibian Dollar"
+        },
+        {
+            "CurrencyIso": "NGN",
+            "CurrencyName": "Nigerian Naira"
+        },
+        {
+            "CurrencyIso": "NIO",
+            "CurrencyName": "Nicaraguan Cordoba Oro"
+        },
+        {
+            "CurrencyIso": "NPR",
+            "CurrencyName": "Nepalese rupee"
+        },
+        {
+            "CurrencyIso": "NZD",
+            "CurrencyName": "New Zealand Dollar"
+        },
+        {
+            "CurrencyIso": "OMR",
+            "CurrencyName": "Omani Rial"
+        },
+        {
+            "CurrencyIso": "PAB",
+            "CurrencyName": "Panamanian Balboa"
+        },
+        {
+            "CurrencyIso": "PEN",
+            "CurrencyName": "Nuevo Sol"
+        },
+        {
+            "CurrencyIso": "PGK",
+            "CurrencyName": "Papua New Guinean kina"
+        },
+        {
+            "CurrencyIso": "PHP",
+            "CurrencyName": "Philippine Peso"
+        },
+        {
+            "CurrencyIso": "PKR",
+            "CurrencyName": "Pakistan Rupee"
+        },
+        {
+            "CurrencyIso": "PLN",
+            "CurrencyName": "Zloty"
+        },
+        {
+            "CurrencyIso": "PYG",
+            "CurrencyName": "Guaraní"
+        },
+        {
+            "CurrencyIso": "QAR",
+            "CurrencyName": "Qatari Rial"
+        },
+        {
+            "CurrencyIso": "RON",
+            "CurrencyName": "Romanian New Lei"
+        },
+        {
+            "CurrencyIso": "RSD",
+            "CurrencyName": "Serbian Dinar"
+        },
+        {
+            "CurrencyIso": "RUB",
+            "CurrencyName": "Russian Rouble"
+        },
+        {
+            "CurrencyIso": "RWF",
+            "CurrencyName": "Rwandan Franc"
+        },
+        {
+            "CurrencyIso": "SAR",
+            "CurrencyName": "Riyal"
+        },
+        {
+            "CurrencyIso": "SBD",
+            "CurrencyName": "Solomon Islands Dollar"
+        },
+        {
+            "CurrencyIso": "SCR",
+            "CurrencyName": "Seychelles Rupee"
+        },
+        {
+            "CurrencyIso": "SDG",
+            "CurrencyName": "Sudanese pound"
+        },
+        {
+            "CurrencyIso": "SEK",
+            "CurrencyName": "Swedish krona"
+        },
+        {
+            "CurrencyIso": "SGD",
+            "CurrencyName": "Singapore Dollar"
+        },
+        {
+            "CurrencyIso": "SHP",
+            "CurrencyName": "Saint Helena Pound"
+        },
+        {
+            "CurrencyIso": "SLE",
+            "CurrencyName": "Sierra Leonean Leone"
+        },
+        {
+            "CurrencyIso": "SLL",
+            "CurrencyName": "Sierra Leonean Leone"
+        },
+        {
+            "CurrencyIso": "SOS",
+            "CurrencyName": "Somali Shilling"
+        },
+        {
+            "CurrencyIso": "SRD",
+            "CurrencyName": "Surinamese dollar"
+        },
+        {
+            "CurrencyIso": "SSP",
+            "CurrencyName": "South Sudan Pound"
+        },
+        {
+            "CurrencyIso": "STN",
+            "CurrencyName": "Sao Tome & Principe Dobra"
+        },
+        {
+            "CurrencyIso": "SYP",
+            "CurrencyName": "Syrian Pound"
+        },
+        {
+            "CurrencyIso": "SZL",
+            "CurrencyName": "Lilangeni"
+        },
+        {
+            "CurrencyIso": "TE2",
+            "CurrencyName": "TEST2"
+        },
+        {
+            "CurrencyIso": "TES",
+            "CurrencyName": "TEST"
+        },
+        {
+            "CurrencyIso": "THB",
+            "CurrencyName": "Thai Baht"
+        },
+        {
+            "CurrencyIso": "TJS",
+            "CurrencyName": "Tajikistani Somoni"
+        },
+        {
+            "CurrencyIso": "TMT",
+            "CurrencyName": "Turkmen New Manat"
+        },
+        {
+            "CurrencyIso": "TND",
+            "CurrencyName": "Tunisian Dinar"
+        },
+        {
+            "CurrencyIso": "TOP",
+            "CurrencyName": "Tonga Pa'anga"
+        },
+        {
+            "CurrencyIso": "TRY",
+            "CurrencyName": "Turkish Lira"
+        },
+        {
+            "CurrencyIso": "TTD",
+            "CurrencyName": "Trinidad and Tobago dollar"
+        },
+        {
+            "CurrencyIso": "TWD",
+            "CurrencyName": "New Taiwan Dollar"
+        },
+        {
+            "CurrencyIso": "TZS",
+            "CurrencyName": "Tanzanian Shilling"
+        },
+        {
+            "CurrencyIso": "UAH",
+            "CurrencyName": "Ukrainian Hryvnia"
+        },
+        {
+            "CurrencyIso": "UGX",
+            "CurrencyName": "Ugandan shilling"
+        },
+        {
+            "CurrencyIso": "USD",
+            "CurrencyName": "US Dollar"
+        },
+        {
+            "CurrencyIso": "UYU",
+            "CurrencyName": "Uruguayan peso"
+        },
+        {
+            "CurrencyIso": "UZS",
+            "CurrencyName": "Uzbekistani Som"
+        },
+        {
+            "CurrencyIso": "VEF",
+            "CurrencyName": "Venezuelan bolívar"
+        },
+        {
+            "CurrencyIso": "VES",
+            "CurrencyName": "Venezuelan bolívar soberano"
+        },
+        {
+            "CurrencyIso": "VND",
+            "CurrencyName": "Vietnamese dong"
+        },
+        {
+            "CurrencyIso": "VUV",
+            "CurrencyName": "Vanuatu"
+        },
+        {
+            "CurrencyIso": "WST",
+            "CurrencyName": "Tala"
+        },
+        {
+            "CurrencyIso": "XAF",
+            "CurrencyName": "CFA Franc BEAC"
+        },
+        {
+            "CurrencyIso": "XCD",
+            "CurrencyName": "East Caribbean Dollar"
+        },
+        {
+            "CurrencyIso": "XCG",
+            "CurrencyName": "Caribbean Guilder"
+        },
+        {
+            "CurrencyIso": "XOF",
+            "CurrencyName": "CFA Franc BCEAO"
+        },
+        {
+            "CurrencyIso": "XPF",
+            "CurrencyName": "CFP Franc"
+        },
+        {
+            "CurrencyIso": "YER",
+            "CurrencyName": "Yemeni Rial"
+        },
+        {
+            "CurrencyIso": "ZAR",
+            "CurrencyName": "South African Rand"
+        },
+        {
+            "CurrencyIso": "ZMK",
+            "CurrencyName": "Zambian Kwacha"
+        },
+        {
+            "CurrencyIso": "ZMW",
+            "CurrencyName": "Zambian Kwacha"
+        },
+        {
+            "CurrencyIso": "ZWL",
+            "CurrencyName": "Zimbabwe Dollar"
+        }
+    ]
+}

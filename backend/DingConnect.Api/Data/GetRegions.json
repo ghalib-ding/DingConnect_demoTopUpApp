@@ -1,0 +1,1181 @@
+{
+    "ResultCode": 1,
+    "ErrorCodes": [],
+    "Items": [
+        {
+            "RegionCode": "QA",
+            "RegionName": "Qatar",
+            "CountryIso": "QA"
+        },
+        {
+            "RegionCode": "VU",
+            "RegionName": "Vanuatu",
+            "CountryIso": "VU"
+        },
+        {
+            "RegionCode": "BQ",
+            "RegionName": "Bonaire",
+            "CountryIso": "BQ"
+        },
+        {
+            "RegionCode": "GM",
+            "RegionName": "Gambia",
+            "CountryIso": "GM"
+        },
+        {
+            "RegionCode": "IL",
+            "RegionName": "Israel",
+            "CountryIso": "IL"
+        },
+        {
+            "RegionCode": "NR",
+            "RegionName": "Nauru",
+            "CountryIso": "NR"
+        },
+        {
+            "RegionCode": "CD",
+            "RegionName": "Democratic Republic of  the Congo",
+            "CountryIso": "CD"
+        },
+        {
+            "RegionCode": "LS",
+            "RegionName": "Lesotho",
+            "CountryIso": "LS"
+        },
+        {
+            "RegionCode": "FI",
+            "RegionName": "Finland",
+            "CountryIso": "FI"
+        },
+        {
+            "RegionCode": "TO",
+            "RegionName": "Tonga",
+            "CountryIso": "TO"
+        },
+        {
+            "RegionCode": "LV",
+            "RegionName": "Latvia",
+            "CountryIso": "LV"
+        },
+        {
+            "RegionCode": "CR",
+            "RegionName": "Costa Rica",
+            "CountryIso": "CR"
+        },
+        {
+            "RegionCode": "CW",
+            "RegionName": "Curacao",
+            "CountryIso": "CW"
+        },
+        {
+            "RegionCode": "NC",
+            "RegionName": "New Caledonia",
+            "CountryIso": "NC"
+        },
+        {
+            "RegionCode": "DK",
+            "RegionName": "Denmark",
+            "CountryIso": "DK"
+        },
+        {
+            "RegionCode": "MF",
+            "RegionName": "St. Martin",
+            "CountryIso": "MF"
+        },
+        {
+            "RegionCode": "CH",
+            "RegionName": "Switzerland",
+            "CountryIso": "CH"
+        },
+        {
+            "RegionCode": "RE",
+            "RegionName": "Reunion",
+            "CountryIso": "RE"
+        },
+        {
+            "RegionCode": "WS",
+            "RegionName": "Samoa",
+            "CountryIso": "WS"
+        },
+        {
+            "RegionCode": "MK",
+            "RegionName": "Macedonia",
+            "CountryIso": "MK"
+        },
+        {
+            "RegionCode": "CM",
+            "RegionName": "Cameroon",
+            "CountryIso": "CM"
+        },
+        {
+            "RegionCode": "SY",
+            "RegionName": "Syria",
+            "CountryIso": "SY"
+        },
+        {
+            "RegionCode": "AL",
+            "RegionName": "Albania",
+            "CountryIso": "AL"
+        },
+        {
+            "RegionCode": "DE",
+            "RegionName": "Germany",
+            "CountryIso": "DE"
+        },
+        {
+            "RegionCode": "MP",
+            "RegionName": "Northern Mariana Islands",
+            "CountryIso": "MP"
+        },
+        {
+            "RegionCode": "CF",
+            "RegionName": "Central African Republic",
+            "CountryIso": "CF"
+        },
+        {
+            "RegionCode": "SR",
+            "RegionName": "Suriname",
+            "CountryIso": "SR"
+        },
+        {
+            "RegionCode": "TV",
+            "RegionName": "Tuvalu",
+            "CountryIso": "TV"
+        },
+        {
+            "RegionCode": "AI",
+            "RegionName": "Anguilla",
+            "CountryIso": "AI"
+        },
+        {
+            "RegionCode": "RS",
+            "RegionName": "Serbia",
+            "CountryIso": "RS"
+        },
+        {
+            "RegionCode": "TM",
+            "RegionName": "Turkmenistan",
+            "CountryIso": "TM"
+        },
+        {
+            "RegionCode": "MU",
+            "RegionName": "Mauritius",
+            "CountryIso": "MU"
+        },
+        {
+            "RegionCode": "BA",
+            "RegionName": "Bosnia & Herzegovina",
+            "CountryIso": "BA"
+        },
+        {
+            "RegionCode": "UA",
+            "RegionName": "Ukraine",
+            "CountryIso": "UA"
+        },
+        {
+            "RegionCode": "LT",
+            "RegionName": "Lithuania",
+            "CountryIso": "LT"
+        },
+        {
+            "RegionCode": "AF",
+            "RegionName": "Afghanistan",
+            "CountryIso": "AF"
+        },
+        {
+            "RegionCode": "SH",
+            "RegionName": "St. Helena",
+            "CountryIso": "SH"
+        },
+        {
+            "RegionCode": "JM",
+            "RegionName": "Jamaica",
+            "CountryIso": "JM"
+        },
+        {
+            "RegionCode": "MZ",
+            "RegionName": "Mozambique",
+            "CountryIso": "MZ"
+        },
+        {
+            "RegionCode": "BD",
+            "RegionName": "Bangladesh",
+            "CountryIso": "BD"
+        },
+        {
+            "RegionCode": "SM",
+            "RegionName": "San Marino",
+            "CountryIso": "SM"
+        },
+        {
+            "RegionCode": "JP",
+            "RegionName": "Japan",
+            "CountryIso": "JP"
+        },
+        {
+            "RegionCode": "PA",
+            "RegionName": "Panama",
+            "CountryIso": "PA"
+        },
+        {
+            "RegionCode": "KZ",
+            "RegionName": "Kazakhstan",
+            "CountryIso": "KZ"
+        },
+        {
+            "RegionCode": "MD",
+            "RegionName": "Moldova",
+            "CountryIso": "MD"
+        },
+        {
+            "RegionCode": "BR",
+            "RegionName": "Brazil",
+            "CountryIso": "BR"
+        },
+        {
+            "RegionCode": "GL",
+            "RegionName": "Greenland",
+            "CountryIso": "GL"
+        },
+        {
+            "RegionCode": "AU",
+            "RegionName": "Australia",
+            "CountryIso": "AU"
+        },
+        {
+            "RegionCode": "GI",
+            "RegionName": "Gibraltar",
+            "CountryIso": "GI"
+        },
+        {
+            "RegionCode": "AR",
+            "RegionName": "Argentina",
+            "CountryIso": "AR"
+        },
+        {
+            "RegionCode": "OM",
+            "RegionName": "Oman",
+            "CountryIso": "OM"
+        },
+        {
+            "RegionCode": "GR",
+            "RegionName": "Greece",
+            "CountryIso": "GR"
+        },
+        {
+            "RegionCode": "BH",
+            "RegionName": "Bahrain",
+            "CountryIso": "BH"
+        },
+        {
+            "RegionCode": "KE",
+            "RegionName": "Kenya",
+            "CountryIso": "KE"
+        },
+        {
+            "RegionCode": "EE",
+            "RegionName": "Estonia",
+            "CountryIso": "EE"
+        },
+        {
+            "RegionCode": "PM",
+            "RegionName": "St. Pierre & Miquelon",
+            "CountryIso": "PM"
+        },
+        {
+            "RegionCode": "KN",
+            "RegionName": "St. Kitts",
+            "CountryIso": "KN"
+        },
+        {
+            "RegionCode": "HT",
+            "RegionName": "Haiti",
+            "CountryIso": "HT"
+        },
+        {
+            "RegionCode": "PH",
+            "RegionName": "Philippines",
+            "CountryIso": "PH"
+        },
+        {
+            "RegionCode": "IR",
+            "RegionName": "Iran",
+            "CountryIso": "IR"
+        },
+        {
+            "RegionCode": "BY",
+            "RegionName": "Belarus",
+            "CountryIso": "BY"
+        },
+        {
+            "RegionCode": "GE",
+            "RegionName": "Georgia",
+            "CountryIso": "GE"
+        },
+        {
+            "RegionCode": "ET",
+            "RegionName": "Ethiopia",
+            "CountryIso": "ET"
+        },
+        {
+            "RegionCode": "PG",
+            "RegionName": "Papua New Guinea",
+            "CountryIso": "PG"
+        },
+        {
+            "RegionCode": "GN",
+            "RegionName": "Guinea",
+            "CountryIso": "GN"
+        },
+        {
+            "RegionCode": "ID",
+            "RegionName": "Indonesia",
+            "CountryIso": "ID"
+        },
+        {
+            "RegionCode": "NZ",
+            "RegionName": "New Zealand",
+            "CountryIso": "NZ"
+        },
+        {
+            "RegionCode": "NU",
+            "RegionName": "Niue",
+            "CountryIso": "NU"
+        },
+        {
+            "RegionCode": "CA",
+            "RegionName": "Canada",
+            "CountryIso": "CA"
+        },
+        {
+            "RegionCode": "GT",
+            "RegionName": "Guatemala",
+            "CountryIso": "GT"
+        },
+        {
+            "RegionCode": "TW",
+            "RegionName": "Taiwan",
+            "CountryIso": "TW"
+        },
+        {
+            "RegionCode": "TJ",
+            "RegionName": "Tajikistan",
+            "CountryIso": "TJ"
+        },
+        {
+            "RegionCode": "IN",
+            "RegionName": "India",
+            "CountryIso": "IN"
+        },
+        {
+            "RegionCode": "NP",
+            "RegionName": "Nepal",
+            "CountryIso": "NP"
+        },
+        {
+            "RegionCode": "EC",
+            "RegionName": "Ecuador",
+            "CountryIso": "EC"
+        },
+        {
+            "RegionCode": "LU",
+            "RegionName": "Luxembourg",
+            "CountryIso": "LU"
+        },
+        {
+            "RegionCode": "RW",
+            "RegionName": "Rwanda",
+            "CountryIso": "RW"
+        },
+        {
+            "RegionCode": "MY",
+            "RegionName": "Malaysia",
+            "CountryIso": "MY"
+        },
+        {
+            "RegionCode": "FR",
+            "RegionName": "France",
+            "CountryIso": "FR"
+        },
+        {
+            "RegionCode": "TD",
+            "RegionName": "Chad",
+            "CountryIso": "TD"
+        },
+        {
+            "RegionCode": "NF",
+            "RegionName": "Norfolk Island",
+            "CountryIso": "NF"
+        },
+        {
+            "RegionCode": "UZ",
+            "RegionName": "Uzbekistan",
+            "CountryIso": "UZ"
+        },
+        {
+            "RegionCode": "MC",
+            "RegionName": "Monaco",
+            "CountryIso": "MC"
+        },
+        {
+            "RegionCode": "ER",
+            "RegionName": "Eritrea",
+            "CountryIso": "ER"
+        },
+        {
+            "RegionCode": "CU",
+            "RegionName": "Cuba",
+            "CountryIso": "CU"
+        },
+        {
+            "RegionCode": "LB",
+            "RegionName": "Lebanon",
+            "CountryIso": "LB"
+        },
+        {
+            "RegionCode": "AT",
+            "RegionName": "Austria",
+            "CountryIso": "AT"
+        },
+        {
+            "RegionCode": "DM",
+            "RegionName": "Dominica",
+            "CountryIso": "DM"
+        },
+        {
+            "RegionCode": "MH",
+            "RegionName": "Marshall Islands",
+            "CountryIso": "MH"
+        },
+        {
+            "RegionCode": "CN",
+            "RegionName": "China",
+            "CountryIso": "CN"
+        },
+        {
+            "RegionCode": "SZ",
+            "RegionName": "Eswatini",
+            "CountryIso": "SZ"
+        },
+        {
+            "RegionCode": "LI",
+            "RegionName": "Liechtenstein",
+            "CountryIso": "LI"
+        },
+        {
+            "RegionCode": "MM",
+            "RegionName": "Myanmar",
+            "CountryIso": "MM"
+        },
+        {
+            "RegionCode": "ZW",
+            "RegionName": "Zimbabwe",
+            "CountryIso": "ZW"
+        },
+        {
+            "RegionCode": "BI",
+            "RegionName": "Burundi",
+            "CountryIso": "BI"
+        },
+        {
+            "RegionCode": "AN",
+            "RegionName": "Netherlands Antilles",
+            "CountryIso": "AN"
+        },
+        {
+            "RegionCode": "PW",
+            "RegionName": "Palau",
+            "CountryIso": "PW"
+        },
+        {
+            "RegionCode": "TH",
+            "RegionName": "Thailand",
+            "CountryIso": "TH"
+        },
+        {
+            "RegionCode": "MR",
+            "RegionName": "Mauritania",
+            "CountryIso": "MR"
+        },
+        {
+            "RegionCode": "DZ",
+            "RegionName": "Algeria",
+            "CountryIso": "DZ"
+        },
+        {
+            "RegionCode": "KI",
+            "RegionName": "Kiribati",
+            "CountryIso": "KI"
+        },
+        {
+            "RegionCode": "CY",
+            "RegionName": "Cyprus",
+            "CountryIso": "CY"
+        },
+        {
+            "RegionCode": "PR",
+            "RegionName": "Puerto Rico",
+            "CountryIso": "PR"
+        },
+        {
+            "RegionCode": "HU",
+            "RegionName": "Hungary",
+            "CountryIso": "HU"
+        },
+        {
+            "RegionCode": "MW",
+            "RegionName": "Malawi",
+            "CountryIso": "MW"
+        },
+        {
+            "RegionCode": "BG",
+            "RegionName": "Bulgaria",
+            "CountryIso": "BG"
+        },
+        {
+            "RegionCode": "KR",
+            "RegionName": "South Korea",
+            "CountryIso": "KR"
+        },
+        {
+            "RegionCode": "BZ",
+            "RegionName": "Belize",
+            "CountryIso": "BZ"
+        },
+        {
+            "RegionCode": "SN",
+            "RegionName": "Senegal",
+            "CountryIso": "SN"
+        },
+        {
+            "RegionCode": "GD",
+            "RegionName": "Grenada",
+            "CountryIso": "GD"
+        },
+        {
+            "RegionCode": "RO",
+            "RegionName": "Romania",
+            "CountryIso": "RO"
+        },
+        {
+            "RegionCode": "KW",
+            "RegionName": "Kuwait",
+            "CountryIso": "KW"
+        },
+        {
+            "RegionCode": "MA",
+            "RegionName": "Morocco",
+            "CountryIso": "MA"
+        },
+        {
+            "RegionCode": "SC",
+            "RegionName": "Seychelles",
+            "CountryIso": "SC"
+        },
+        {
+            "RegionCode": "GA",
+            "RegionName": "Gabon",
+            "CountryIso": "GA"
+        },
+        {
+            "RegionCode": "AZ",
+            "RegionName": "Azerbaijan",
+            "CountryIso": "AZ"
+        },
+        {
+            "RegionCode": "SD",
+            "RegionName": "Sudan",
+            "CountryIso": "SD"
+        },
+        {
+            "RegionCode": "AW",
+            "RegionName": "Aruba",
+            "CountryIso": "AW"
+        },
+        {
+            "RegionCode": "GW",
+            "RegionName": "Guinea Bissau",
+            "CountryIso": "GW"
+        },
+        {
+            "RegionCode": "GP",
+            "RegionName": "Guadeloupe",
+            "CountryIso": "GP"
+        },
+        {
+            "RegionCode": "BN",
+            "RegionName": "Brunei Darussalam",
+            "CountryIso": "BN"
+        },
+        {
+            "RegionCode": "VE",
+            "RegionName": "Venezuela",
+            "CountryIso": "VE"
+        },
+        {
+            "RegionCode": "NL",
+            "RegionName": "Netherlands",
+            "CountryIso": "NL"
+        },
+        {
+            "RegionCode": "YE",
+            "RegionName": "Yemen",
+            "CountryIso": "YE"
+        },
+        {
+            "RegionCode": "EG",
+            "RegionName": "Egypt",
+            "CountryIso": "EG"
+        },
+        {
+            "RegionCode": "HK",
+            "RegionName": "Hong Kong",
+            "CountryIso": "HK"
+        },
+        {
+            "RegionCode": "NG",
+            "RegionName": "Nigeria",
+            "CountryIso": "NG"
+        },
+        {
+            "RegionCode": "GF",
+            "RegionName": "French Guiana",
+            "CountryIso": "GF"
+        },
+        {
+            "RegionCode": "CI",
+            "RegionName": "Ivory Coast",
+            "CountryIso": "CI"
+        },
+        {
+            "RegionCode": "US",
+            "RegionName": "United States",
+            "CountryIso": "US"
+        },
+        {
+            "RegionCode": "TR",
+            "RegionName": "Turkey",
+            "CountryIso": "TR"
+        },
+        {
+            "RegionCode": "FO",
+            "RegionName": "Faroe Islands",
+            "CountryIso": "FO"
+        },
+        {
+            "RegionCode": "MQ",
+            "RegionName": "Martinique",
+            "CountryIso": "MQ"
+        },
+        {
+            "RegionCode": "CG",
+            "RegionName": "Republic of the Congo",
+            "CountryIso": "CG"
+        },
+        {
+            "RegionCode": "WF",
+            "RegionName": "Wallis & Futuna",
+            "CountryIso": "WF"
+        },
+        {
+            "RegionCode": "FJ",
+            "RegionName": "Fiji",
+            "CountryIso": "FJ"
+        },
+        {
+            "RegionCode": "VG",
+            "RegionName": "British Virgin Islands",
+            "CountryIso": "VG"
+        },
+        {
+            "RegionCode": "TL",
+            "RegionName": "Timor-Leste",
+            "CountryIso": "TL"
+        },
+        {
+            "RegionCode": "MV",
+            "RegionName": "Maldives",
+            "CountryIso": "MV"
+        },
+        {
+            "RegionCode": "AG",
+            "RegionName": "Antigua",
+            "CountryIso": "AG"
+        },
+        {
+            "RegionCode": "RU",
+            "RegionName": "Russia",
+            "CountryIso": "RU"
+        },
+        {
+            "RegionCode": "TC",
+            "RegionName": "Turks and Caicos",
+            "CountryIso": "TC"
+        },
+        {
+            "RegionCode": "NI",
+            "RegionName": "Nicaragua",
+            "CountryIso": "NI"
+        },
+        {
+            "RegionCode": "ZA",
+            "RegionName": "South Africa",
+            "CountryIso": "ZA"
+        },
+        {
+            "RegionCode": "UG",
+            "RegionName": "Uganda",
+            "CountryIso": "UG"
+        },
+        {
+            "RegionCode": "CV",
+            "RegionName": "Cape Verde",
+            "CountryIso": "CV"
+        },
+        {
+            "RegionCode": "SB",
+            "RegionName": "Solomon Islands",
+            "CountryIso": "SB"
+        },
+        {
+            "RegionCode": "LA",
+            "RegionName": "Laos",
+            "CountryIso": "LA"
+        },
+        {
+            "RegionCode": "ME",
+            "RegionName": "Montenegro",
+            "CountryIso": "ME"
+        },
+        {
+            "RegionCode": "CK",
+            "RegionName": "Cook Islands",
+            "CountryIso": "CK"
+        },
+        {
+            "RegionCode": "SG",
+            "RegionName": "Singapore",
+            "CountryIso": "SG"
+        },
+        {
+            "RegionCode": "DO",
+            "RegionName": "Dominican Republic",
+            "CountryIso": "DO"
+        },
+        {
+            "RegionCode": "BT",
+            "RegionName": "Bhutan",
+            "CountryIso": "BT"
+        },
+        {
+            "RegionCode": "CL",
+            "RegionName": "Chile",
+            "CountryIso": "CL"
+        },
+        {
+            "RegionCode": "SX",
+            "RegionName": "Sint Maarten (Dutch part)",
+            "CountryIso": "SX"
+        },
+        {
+            "RegionCode": "LK",
+            "RegionName": "Sri Lanka",
+            "CountryIso": "LK"
+        },
+        {
+            "RegionCode": "AS",
+            "RegionName": "American Samoa",
+            "CountryIso": "AS"
+        },
+        {
+            "RegionCode": "MO",
+            "RegionName": "Macao",
+            "CountryIso": "MO"
+        },
+        {
+            "RegionCode": "BO",
+            "RegionName": "Bolivia",
+            "CountryIso": "BO"
+        },
+        {
+            "RegionCode": "CZ",
+            "RegionName": "Czech Republic",
+            "CountryIso": "CZ"
+        },
+        {
+            "RegionCode": "MT",
+            "RegionName": "Malta",
+            "CountryIso": "MT"
+        },
+        {
+            "RegionCode": "BB",
+            "RegionName": "Barbados",
+            "CountryIso": "BB"
+        },
+        {
+            "RegionCode": "SV",
+            "RegionName": "El Salvador",
+            "CountryIso": "SV"
+        },
+        {
+            "RegionCode": "PL",
+            "RegionName": "Poland",
+            "CountryIso": "PL"
+        },
+        {
+            "RegionCode": "AE",
+            "RegionName": "United Arab Emirates",
+            "CountryIso": "AE"
+        },
+        {
+            "RegionCode": "SK",
+            "RegionName": "Slovakia",
+            "CountryIso": "SK"
+        },
+        {
+            "RegionCode": "GY",
+            "RegionName": "Guyana",
+            "CountryIso": "GY"
+        },
+        {
+            "RegionCode": "BE",
+            "RegionName": "Belgium",
+            "CountryIso": "BE"
+        },
+        {
+            "RegionCode": "PK",
+            "RegionName": "Pakistan",
+            "CountryIso": "PK"
+        },
+        {
+            "RegionCode": "KP",
+            "RegionName": "North Korea",
+            "CountryIso": "KP"
+        },
+        {
+            "RegionCode": "IS",
+            "RegionName": "Iceland",
+            "CountryIso": "IS"
+        },
+        {
+            "RegionCode": "SL",
+            "RegionName": "Sierra Leone",
+            "CountryIso": "SL"
+        },
+        {
+            "RegionCode": "GB",
+            "RegionName": "United Kingdom",
+            "CountryIso": "GB"
+        },
+        {
+            "RegionCode": "HR",
+            "RegionName": "Croatia",
+            "CountryIso": "HR"
+        },
+        {
+            "RegionCode": "PF",
+            "RegionName": "French Polynesia",
+            "CountryIso": "PF"
+        },
+        {
+            "RegionCode": "BS",
+            "RegionName": "The Bahamas",
+            "CountryIso": "BS"
+        },
+        {
+            "RegionCode": "SA",
+            "RegionName": "Saudi Arabia",
+            "CountryIso": "SA"
+        },
+        {
+            "RegionCode": "IE",
+            "RegionName": "Ireland",
+            "CountryIso": "IE"
+        },
+        {
+            "RegionCode": "GH",
+            "RegionName": "Ghana",
+            "CountryIso": "GH"
+        },
+        {
+            "RegionCode": "GU",
+            "RegionName": "Guam",
+            "CountryIso": "GU"
+        },
+        {
+            "RegionCode": "FK",
+            "RegionName": "Falkland Islands (Malvinas)",
+            "CountryIso": "FK"
+        },
+        {
+            "RegionCode": "IO",
+            "RegionName": "British Indian Ocean Territory",
+            "CountryIso": "IO"
+        },
+        {
+            "RegionCode": "NO",
+            "RegionName": "Norway",
+            "CountryIso": "NO"
+        },
+        {
+            "RegionCode": "HN",
+            "RegionName": "Honduras",
+            "CountryIso": "HN"
+        },
+        {
+            "RegionCode": "VC",
+            "RegionName": "St. Vincent",
+            "CountryIso": "VC"
+        },
+        {
+            "RegionCode": "IT",
+            "RegionName": "Italy",
+            "CountryIso": "IT"
+        },
+        {
+            "RegionCode": "VN",
+            "RegionName": "Vietnam",
+            "CountryIso": "VN"
+        },
+        {
+            "RegionCode": "TG",
+            "RegionName": "Togo",
+            "CountryIso": "TG"
+        },
+        {
+            "RegionCode": "IQ",
+            "RegionName": "Iraq",
+            "CountryIso": "IQ"
+        },
+        {
+            "RegionCode": "NE",
+            "RegionName": "Niger",
+            "CountryIso": "NE"
+        },
+        {
+            "RegionCode": "ES",
+            "RegionName": "Spain",
+            "CountryIso": "ES"
+        },
+        {
+            "RegionCode": "VI",
+            "RegionName": "US Virgin Islands",
+            "CountryIso": "VI"
+        },
+        {
+            "RegionCode": "TZ",
+            "RegionName": "Tanzania",
+            "CountryIso": "TZ"
+        },
+        {
+            "RegionCode": "CO",
+            "RegionName": "Colombia",
+            "CountryIso": "CO"
+        },
+        {
+            "RegionCode": "MN",
+            "RegionName": "Mongolia",
+            "CountryIso": "MN"
+        },
+        {
+            "RegionCode": "TT",
+            "RegionName": "Trinidad and Tobago",
+            "CountryIso": "TT"
+        },
+        {
+            "RegionCode": "AO",
+            "RegionName": "Angola",
+            "CountryIso": "AO"
+        },
+        {
+            "RegionCode": "FM",
+            "RegionName": "Micronesia",
+            "CountryIso": "FM"
+        },
+        {
+            "RegionCode": "TK",
+            "RegionName": "Tokelau",
+            "CountryIso": "TK"
+        },
+        {
+            "RegionCode": "MS",
+            "RegionName": "Montserrat",
+            "CountryIso": "MS"
+        },
+        {
+            "RegionCode": "LR",
+            "RegionName": "Liberia",
+            "CountryIso": "LR"
+        },
+        {
+            "RegionCode": "AD",
+            "RegionName": "Andorra",
+            "CountryIso": "AD"
+        },
+        {
+            "RegionCode": "TN",
+            "RegionName": "Tunisia",
+            "CountryIso": "TN"
+        },
+        {
+            "RegionCode": "JO",
+            "RegionName": "Jordan",
+            "CountryIso": "JO"
+        },
+        {
+            "RegionCode": "MX",
+            "RegionName": "Mexico",
+            "CountryIso": "MX"
+        },
+        {
+            "RegionCode": "BF",
+            "RegionName": "Burkina Faso",
+            "CountryIso": "BF"
+        },
+        {
+            "RegionCode": "LY",
+            "RegionName": "Libya",
+            "CountryIso": "LY"
+        },
+        {
+            "RegionCode": "SO",
+            "RegionName": "Somaliland",
+            "CountryIso": "SO"
+        },
+        {
+            "RegionCode": "TE",
+            "RegionName": "TEST",
+            "CountryIso": "TE"
+        },
+        {
+            "RegionCode": "UY",
+            "RegionName": "Uruguay",
+            "CountryIso": "UY"
+        },
+        {
+            "RegionCode": "LC",
+            "RegionName": "St. Lucia",
+            "CountryIso": "LC"
+        },
+        {
+            "RegionCode": "XK",
+            "RegionName": "Kosovo",
+            "CountryIso": "XK"
+        },
+        {
+            "RegionCode": "DJ",
+            "RegionName": "Djibouti",
+            "CountryIso": "DJ"
+        },
+        {
+            "RegionCode": "KY",
+            "RegionName": "Cayman Islands",
+            "CountryIso": "KY"
+        },
+        {
+            "RegionCode": "MG",
+            "RegionName": "Madagascar",
+            "CountryIso": "MG"
+        },
+        {
+            "RegionCode": "BW",
+            "RegionName": "Botswana",
+            "CountryIso": "BW"
+        },
+        {
+            "RegionCode": "SE",
+            "RegionName": "Sweden",
+            "CountryIso": "SE"
+        },
+        {
+            "RegionCode": "ZM",
+            "RegionName": "Zambia",
+            "CountryIso": "ZM"
+        },
+        {
+            "RegionCode": "PY",
+            "RegionName": "Paraguay",
+            "CountryIso": "PY"
+        },
+        {
+            "RegionCode": "ML",
+            "RegionName": "Mali",
+            "CountryIso": "ML"
+        },
+        {
+            "RegionCode": "BJ",
+            "RegionName": "Benin",
+            "CountryIso": "BJ"
+        },
+        {
+            "RegionCode": "KG",
+            "RegionName": "Kyrgyzstan",
+            "CountryIso": "KG"
+        },
+        {
+            "RegionCode": "AM",
+            "RegionName": "Armenia",
+            "CountryIso": "AM"
+        },
+        {
+            "RegionCode": "PT",
+            "RegionName": "Portugal",
+            "CountryIso": "PT"
+        },
+        {
+            "RegionCode": "GQ",
+            "RegionName": "Equatorial Guinea",
+            "CountryIso": "GQ"
+        },
+        {
+            "RegionCode": "BM",
+            "RegionName": "Bermuda",
+            "CountryIso": "BM"
+        },
+        {
+            "RegionCode": "SS",
+            "RegionName": "South Sudan",
+            "CountryIso": "SS"
+        },
+        {
+            "RegionCode": "KH",
+            "RegionName": "Cambodia",
+            "CountryIso": "KH"
+        },
+        {
+            "RegionCode": "PS",
+            "RegionName": "Palestine",
+            "CountryIso": "PS"
+        },
+        {
+            "RegionCode": "XG",
+            "RegionName": "Global",
+            "CountryIso": "XG"
+        },
+        {
+            "RegionCode": "ST",
+            "RegionName": "Sao Tome & Principe",
+            "CountryIso": "ST"
+        },
+        {
+            "RegionCode": "KM",
+            "RegionName": "Comoros",
+            "CountryIso": "KM"
+        },
+        {
+            "RegionCode": "SI",
+            "RegionName": "Slovenia",
+            "CountryIso": "SI"
+        },
+        {
+            "RegionCode": "PE",
+            "RegionName": "Peru",
+            "CountryIso": "PE"
+        },
+        {
+            "RegionCode": "NA",
+            "RegionName": "Namibia",
+            "CountryIso": "NA"
+        }
+    ]
+}

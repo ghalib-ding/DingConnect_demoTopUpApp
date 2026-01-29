@@ -1,0 +1,74 @@
+{
+    "ResultCode": 1,
+    "ErrorCodes": [],
+    "Items": [
+        {
+            "Message": "The submitted request could not be fulfilled exactly, so the system returned the nearest valid result. The context code will indicate why the request could not be fulfilled as submitted.",
+            "Code": "NearestMatch"
+        },
+        {
+            "Message": "A temporary error occurred with the provider. Please try again later. If this persists, please contact support.",
+            "Code": "TransientProviderError"
+        },
+        {
+            "Message": "An error occured with the provider.",
+            "Code": "ProviderError"
+        },
+        {
+            "Message": "The selected product/send amount is not valid for the phone number provided, please try with a different product/send amount. If this persists, please contact support.",
+            "Code": "RechargeNotAllowed"
+        },
+        {
+            "Message": "Too many simultaneous requests were attempted. Please reduce your request rate. Can also occur if a fraud rule is breached for an account number.",
+            "Code": "RateLimited"
+        },
+        {
+            "Message": "There is insufficient distributor balance available to service this request. Please contact finance.",
+            "Code": "InsufficientBalance"
+        },
+        {
+            "Message": "The request failed due to an unclassified reason.",
+            "Code": "OtherError"
+        },
+        {
+            "Message": "One or more request parameters were missing.",
+            "Code": "ParameterMissing"
+        },
+        {
+            "Message": "A duplicate BatchItemRef was used when submitting requests to a batch method.",
+            "Code": "BatchItemRefMustBeUnique"
+        },
+        {
+            "Message": "The submitted AccountNumber parameter failed validation.",
+            "Code": "AccountNumberInvalid"
+        },
+        {
+            "Message": "One or more request parameters contained values that were outside the permitted range.",
+            "Code": "ParameterOutOfRange"
+        },
+        {
+            "Message": "The request was invalid. Please consult the method documentation for correct parameter format.",
+            "Code": "RequestInvalid"
+        },
+        {
+            "Message": "Invalid or missing authentication credentials.",
+            "Code": "AuthenticationFailed"
+        },
+        {
+            "Message": "One or more request parameters were invalid.",
+            "Code": "ParameterInvalid"
+        },
+        {
+            "Message": "The combination of parameters submitted to the method are not permitted.",
+            "Code": "ParameterCombinationInvalid"
+        },
+        {
+            "Message": "One or more request parameters were submitted with too many values.",
+            "Code": "TooManyParameters"
+        },
+        {
+            "Message": "A similar transaction is in progress or was successful recently",
+            "Code": "DuplicateTransactionPrevented"
+        }
+    ]
+}
